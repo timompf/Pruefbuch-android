@@ -1,263 +1,0 @@
-﻿Ltg.:;KA;Seriennummer;Typ;Gr/Mel;SW;Prod.-Datum;Betr.-Stunden;VAL;AL;Param.Nr.;Sensor;Hinweis für automatische Melder;Anzahl Störungen;Aktualisiert
-113;1;378625778234;TDIFF;87/6;?;--.--.----;?;?;?;-;"";"";"";12.03.2024 09:23:20
-113;8;2660880109;DKM;96/2;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:25:42
-113;11;9280300023;DKM;97/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:25:14
-113;13;4824378774;DKM;96/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:25:36
-113;16;5773967794;DKM;100/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:25:13
-113;20;240399004794;TDIFF;87/3;?;--.--.----;?;?;?;-;"";"";"";12.03.2024 09:26:17
-113;22;8974478638;DKM;100/2;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:26:35
-113;33;1109891539;DKM;89/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:28:32
-113;40;9493931610;DKM;93/2;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:29:52
-113;43;9404898052;DKM;93/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:29:02
-113;52;6925040987;DKM;91/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:31:41
-113;55;2531784744;DKM;91/2;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:31:07
-123;20;6179410716;DKM;101/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:38:29
-123;22;2728616246;DKM;101/2;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:38:24
-123;25;1843963855;DKM;105/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:39:29
-123;27;3493003844;DKM;105/2;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:39:39
-123;33;2487451243;DKM;61/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:40:45
-123;39;2935179432;4Gr/2Rel;902/1;?;--.--.----;?;-;-;"";"";"";"";12.03.2024 09:42:58
-123;45;7162402340;DKM;57/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:43:11
-123;47;1695771113;DKM;49/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:43:34
-123;61;835648672832;TDIFF;10/6;?;--.--.----;?;?;?;-;"";"";"";12.03.2024 09:47:21
-123;67;7629810811;DKM;106/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:48:22
-123;82;2292699324;DKM;103/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:52:44
-123;84;9109577407;DKM;102/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:52:15
-123;85;7940711659;DKM;104/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:52:12
-123;89;1134076172;DKM;104/3;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:53:50
-123;90;5226544963;DKM;104/2;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:53:16
-123;93;6330710875;1 Gruppe;900/1;?;--.--.----;?;-;-;"";"";"";"";12.03.2024 09:54:23
-123;94;1636900375;1 Gruppe;900/2;?;--.--.----;?;-;-;"";"";"";"";12.03.2024 09:54:45
-131;2;4837098630;DKM;69/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:58:42
-131;3;4474442073;DKM;67/2;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:58:10
-131;7;8109824215;DKM;64/2;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:59:56
-131;9;2938248877;DKM;64/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:59:24
-131;11;8286956905;DKM;67/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:59:48
-131;14;7036078710;DKM;108/3;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 10:00:36
-131;17;9904131690;DKM;107/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 10:00:42
-131;18;2549961744;DKM;108/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 10:00:05
-131;22;2998105476;DKM;108/2;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 10:01:16
-131;24;4564281331;DKM;109/2;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 10:01:44
-131;28;8441914886;DKM;110/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 10:01:16
-131;30;1847549011;DKM;111/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 10:01:16
-131;35;3295187494;DKM;110/2;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 10:02:41
-131;36;9517872275;DKM;109/3;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 10:02:12
-131;39;9747362886;DKM;109/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 10:03:35
-132;5;8700739785;DKM;72/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:54:17
-132;18;2709091894;DKM;115/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:57:29
-132;23;1674797495;DKM;114/2;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:57:56
-132;26;5908332778;DKM;114/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:58:26
-132;28;4996368509;DKM;112/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:58:49
-132;29;2978895975;DKM;113/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:58:52
-133;1;2766887818;DKM;116/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:18:24
-133;3;3091939952;DKM;117/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:18:24
-133;13;6130507827;DKM;119/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:20:47
-133;17;7848740352;DKM;118/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:21:38
-133;22;3130046798;DKM;77/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:21:57
-133;31;6910702482;DKM;82/1;?;--.--.----;?;?;?;"";"";"";"";12.03.2024 09:23:40
-123;66;504434528267;O;13/2;6.0;16.12.2012;> 8 Jahre 188 Tage;7;9;-;16;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:48:00
-131;25;657051191137;O;16/1;6.0;16.12.2012;> 8 Jahre 188 Tage;29;16;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 10:01:16
-131;26;159555802792;O;16/2;6.0;16.12.2012;> 8 Jahre 188 Tage;8;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 10:01:21
-131;32;750092488890;O;40/2;6.0;16.12.2012;> 8 Jahre 188 Tage;7;9;-;10;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 10:02:33
-131;33;621614734628;O;40/1;6.0;16.12.2012;> 8 Jahre 188 Tage;7;7;-;5;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 10:02:18
-132;12;153085521972;O;26/1;6.0;16.12.2012;> 8 Jahre 188 Tage;15;9;-;15;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:56:23
-132;16;375065571123;O;29/3;6.0;16.12.2012;> 8 Jahre 188 Tage;3;5;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:56:04
-132;17;489281540255;O;29/4;6.0;16.12.2012;> 8 Jahre 188 Tage;9;10;-;7;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:56:53
-132;21;810702727914;O;42/1;6.0;16.12.2012;> 8 Jahre 188 Tage;3;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:57:16
-132;31;691382572039;O;25/1;6.0;16.12.2012;> 8 Jahre 188 Tage;12;9;-;45;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:58:49
-133;8;835052992574;O;33/2;6.0;16.12.2012;> 8 Jahre 188 Tage;3;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:19:06
-133;11;184257641203;O;37/1;6.0;16.12.2012;> 8 Jahre 188 Tage;11;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:20:44
-123;1;283909150137;O;3/3;6.0;16.08.2015;> 8 Jahre 188 Tage;9;11;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:33:46
-123;8;573094412090;O;2/1;6.0;16.08.2015;> 8 Jahre 188 Tage;7;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:35:48
-123;13;278993909382;O;2/4;6.0;16.08.2015;> 8 Jahre 188 Tage;7;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:36:14
-123;18;170249208925;O;4/2;6.0;16.08.2015;> 8 Jahre 188 Tage;7;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:37:44
-123;19;125774380223;O;4/1;6.0;16.08.2015;> 8 Jahre 188 Tage;7;7;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:38:40
-123;21;466185675439;O;5/1;6.0;16.08.2015;> 8 Jahre 188 Tage;9;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:38:38
-123;29;470017794359;O;14/2;6.0;16.08.2015;> 8 Jahre 188 Tage;8;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:39:20
-123;30;822643576139;O;14/1;6.0;16.08.2015;> 8 Jahre 188 Tage;6;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:39:39
-123;31;711309705601;O;14/3;6.0;16.08.2015;> 8 Jahre 188 Tage;7;11;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:40:05
-123;57;497562322723;O;9/1;6.0;16.08.2015;> 8 Jahre 188 Tage;7;10;-;1;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:46:32
-123;58;908719253129;O;9/2;6.0;16.08.2015;> 8 Jahre 188 Tage;4;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:46:08
-123;59;888304706899;O;9/3;6.0;16.08.2015;> 8 Jahre 188 Tage;3;11;-;1;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:46:59
-123;60;413484744701;O;9/4;6.0;16.08.2015;> 8 Jahre 188 Tage;4;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:47:27
-123;62;662283040967;O;10/5;6.0;16.08.2015;> 8 Jahre 188 Tage;1;9;-;5;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:47:04
-123;63;275096039502;O;10/3;6.0;16.08.2015;> 8 Jahre 188 Tage;3;11;-;15;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:47:55
-123;64;475381053554;O;10/1;6.0;16.08.2015;> 8 Jahre 188 Tage;16;9;-;22;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:47:49
-123;65;598308827139;O;13/1;6.0;16.08.2015;> 8 Jahre 188 Tage;9;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:48:08
-123;68;390983103397;O;10/2;6.0;16.08.2015;> 8 Jahre 188 Tage;9;9;-;28;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:48:48
-123;69;957975408947;O;10/4;6.0;16.08.2015;> 8 Jahre 188 Tage;7;9;-;17;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:49:52
-123;70;781946827201;O;11/5;6.0;16.08.2015;> 8 Jahre 188 Tage;5;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:49:48
-123;71;545120059365;O;11/4;6.0;16.08.2015;> 8 Jahre 188 Tage;10;10;-;20;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:49:06
-123;72;197103954964;O;11/3;6.0;16.08.2015;> 8 Jahre 188 Tage;12;10;-;1;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:49:08
-123;73;288088354079;O;11/2;6.0;16.08.2015;> 8 Jahre 188 Tage;10;10;-;2;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:50:39
-123;74;913852022296;O;11/1;6.0;16.08.2015;> 8 Jahre 188 Tage;15;11;-;8;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:50:28
-123;75;809295009295;O;12/2;6.0;16.08.2015;> 8 Jahre 188 Tage;12;10;-;26;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:50:32
-123;76;527293832116;O;7/3;6.0;16.08.2015;> 8 Jahre 188 Tage;13;10;-;1;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:51:49
-123;77;774699852939;O;7/2;6.0;16.08.2015;> 8 Jahre 188 Tage;1;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:51:35
-123;78;931945184473;O;7/1;6.0;16.08.2015;> 8 Jahre 188 Tage;11;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:51:59
-123;79;782211926377;O;6/1;6.0;16.08.2015;> 8 Jahre 188 Tage;3;10;-;30;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:51:16
-123;80;804494301274;O;6/2;6.0;16.08.2015;> 8 Jahre 188 Tage;9;10;-;21;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:52:26
-123;81;911177145763;O;6/3;6.0;16.08.2015;> 8 Jahre 188 Tage;9;10;-;28;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:52:14
-123;86;150313670570;O;15/2;6.0;16.08.2015;> 8 Jahre 188 Tage;19;12;-;13;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:52:33
-123;87;789266534658;O;15/1;6.0;16.08.2015;> 8 Jahre 188 Tage;9;10;-;11;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:53:02
-123;88;450307291260;O;15/3;6.0;16.08.2015;> 8 Jahre 188 Tage;14;12;-;15;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:53:33
-123;91;833655171145;O;8/2;6.0;16.08.2015;> 8 Jahre 188 Tage;18;11;-;22;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:53:35
-123;92;812252949332;O;8/1;6.0;16.08.2015;> 8 Jahre 188 Tage;10;10;-;29;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:53:57
-131;13;731596981394;O;20/1;6.0;16.08.2015;> 8 Jahre 188 Tage;8;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:59:19
-131;15;891411500462;O;23/1;6.0;16.08.2015;> 8 Jahre 188 Tage;29;13;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 10:00:20
-131;16;288222852654;O;39/1;6.0;16.08.2015;> 8 Jahre 188 Tage;3;9;-;37;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 10:00:48
-131;19;254439730524;O;21/2;6.0;16.08.2015;> 8 Jahre 188 Tage;3;12;-;1;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 10:00:50
-131;20;511913456258;O;21/1;6.0;16.08.2015;> 8 Jahre 188 Tage;11;11;-;19;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 10:00:25
-131;21;770457367376;O;22/1;6.0;16.08.2015;> 8 Jahre 188 Tage;6;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 10:00:00
-131;23;366564403930;O;39/2;6.0;16.08.2015;> 8 Jahre 188 Tage;3;9;-;30;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 10:01:11
-131;27;663886856125;O;16/3;6.0;16.08.2015;> 8 Jahre 188 Tage;12;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 10:01:17
-131;29;932083378169;O;17/1;6.0;16.08.2015;> 8 Jahre 188 Tage;29;16;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 10:01:40
-131;31;809425674026;O;18/1;6.0;16.08.2015;> 8 Jahre 188 Tage;5;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 10:01:03
-131;34;178204537745;O;17/2;6.0;16.08.2015;> 8 Jahre 188 Tage;13;9;-;9;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 10:02:59
-131;37;774834839444;O;19/2;6.0;16.08.2015;> 8 Jahre 188 Tage;5;10;-;23;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 10:02:52
-131;38;389773240570;O;19/1;6.0;16.08.2015;> 8 Jahre 188 Tage;11;9;-;20;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 10:02:11
-132;10;571734026607;O;27/1;6.0;16.08.2015;> 8 Jahre 188 Tage;15;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:55:56
-132;11;553040498070;O;24/1;6.0;16.08.2015;> 8 Jahre 188 Tage;6;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:55:30
-132;14;107396160454;O;29/1;6.0;16.08.2015;> 8 Jahre 188 Tage;9;10;-;5;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:56:31
-132;15;895953945318;O;29/2;6.0;16.08.2015;> 8 Jahre 188 Tage;0;9;-;5;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:56:56
-132;19;261571135820;O;31/1;6.0;16.08.2015;> 8 Jahre 188 Tage;4;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:57:35
-132;20;958891471312;O;42/2;6.0;16.08.2015;> 8 Jahre 188 Tage;4;10;-;5;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:57:31
-132;22;214979488054;O;29/5;6.0;16.08.2015;> 8 Jahre 188 Tage;13;9;-;9;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:57:22
-132;24;621650066985;O;28/2;6.0;16.08.2015;> 8 Jahre 188 Tage;8;9;-;18;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:57:38
-132;25;679346224329;O;28/1;6.0;16.08.2015;> 8 Jahre 188 Tage;7;10;-;26;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:58:50
-132;27;361904576165;O;41/1;6.0;16.08.2015;> 8 Jahre 188 Tage;10;9;-;35;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:58:15
-133;4;952559287717;O;35/2;6.0;16.08.2015;> 8 Jahre 188 Tage;9;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:18:50
-133;5;602052126564;O;35/1;6.0;16.08.2015;> 8 Jahre 188 Tage;18;9;-;2;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:19:13
-133;7;882159425472;O;33/1;6.0;16.08.2015;> 8 Jahre 188 Tage;8;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:19:34
-133;9;471748353438;O;38/1;6.0;16.08.2015;> 8 Jahre 188 Tage;7;7;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:19:33
-133;10;834669101048;O;38/2;6.0;16.08.2015;> 8 Jahre 188 Tage;8;7;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:20:51
-133;12;221903613528;O;44/1;6.0;16.08.2015;> 8 Jahre 188 Tage;2;10;-;1;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:20:00
-133;14;292411067515;O;36/3;6.0;16.08.2015;> 8 Jahre 188 Tage;5;9;-;5;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:20:07
-133;15;583216438664;O;36/2;6.0;16.08.2015;> 8 Jahre 188 Tage;1;9;-;3;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:20:37
-133;16;544245191560;O;36/1;6.0;16.08.2015;> 8 Jahre 188 Tage;12;10;-;3;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:20:29
-133;18;139129791239;O;32/1;6.0;16.08.2015;> 8 Jahre 188 Tage;10;9;-;2;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:21:55
-123;2;476448593406;O;1/4;6.0;03.07.2014;> 8 Jahre 188 Tage;0;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:33:16
-123;3;710888349851;O;1/3;6.0;03.07.2014;> 8 Jahre 188 Tage;8;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:33:59
-123;4;499699312622;O;1/2;6.0;03.07.2014;> 8 Jahre 188 Tage;2;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:34:40
-123;5;253434470125;O;1/1;6.0;03.07.2014;> 8 Jahre 188 Tage;12;14;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:34:59
-123;6;418831998061;O;1/5;6.0;03.07.2014;> 8 Jahre 188 Tage;12;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:34:50
-123;7;993665203587;O;1/6;6.0;03.07.2014;> 8 Jahre 188 Tage;2;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:34:36
-123;9;437613901713;O;3/1;6.0;03.07.2014;> 8 Jahre 188 Tage;5;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:35:31
-123;10;817053923102;O;2/2;6.0;03.07.2014;> 8 Jahre 188 Tage;14;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:35:47
-123;11;927320544126;O;3/2;6.0;03.07.2014;> 8 Jahre 188 Tage;14;11;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:35:31
-123;12;961941592033;O;2/3;6.0;03.07.2014;> 8 Jahre 188 Tage;7;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:36:02
-123;14;964642501092;O;4/3;6.0;03.07.2014;> 8 Jahre 188 Tage;10;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:36:31
-123;15;617298577741;O;4/4;6.0;03.07.2014;> 8 Jahre 188 Tage;9;11;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:37:35
-123;16;250182263986;O;4/5;6.0;03.07.2014;> 8 Jahre 188 Tage;12;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:37:55
-123;17;467242168131;O;4/6;6.0;03.07.2014;> 8 Jahre 188 Tage;11;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:37:37
-123;23;818038147354;O;5/2;6.0;03.07.2014;> 8 Jahre 188 Tage;5;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:38:36
-123;24;730128973802;O;30/1;6.0;03.07.2014;> 8 Jahre 188 Tage;1;13;-;12;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:38:00
-123;28;778529678482;O;30/2;6.0;03.07.2014;> 8 Jahre 188 Tage;17;11;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:39:38
-123;32;728201622229;O;62/1;6.3;27.01.2014;> 8 Jahre 188 Tage;11;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:40:16
-123;34;780914925605;O;58/1;6.3;27.01.2014;> 8 Jahre 188 Tage;10;8;-;11;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:40:25
-123;35;595906014865;O;59/1;6.3;27.01.2014;> 8 Jahre 188 Tage;8;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:41:42
-123;36;222854935684;O;45/1;6.3;27.01.2014;> 8 Jahre 188 Tage;12;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:41:30
-123;37;205216517544;O;46/2;6.3;27.01.2014;> 8 Jahre 188 Tage;10;12;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:41:18
-123;38;750555409192;O;47/1;6.3;27.01.2014;> 8 Jahre 188 Tage;11;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:41:49
-123;40;809747964765;O;48/1;6.3;27.01.2014;> 8 Jahre 188 Tage;17;11;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:42:07
-123;41;779423985537;O;48/2;6.3;27.01.2014;> 8 Jahre 188 Tage;12;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:42:12
-123;42;270969976013;O;50/1;6.3;27.01.2014;> 8 Jahre 188 Tage;14;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:42:18
-123;43;914710664607;O;51/1;6.3;27.01.2014;> 8 Jahre 188 Tage;15;15;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:42:31
-123;44;745747773981;O;52/1;6.3;27.01.2014;> 8 Jahre 188 Tage;11;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:43:01
-123;46;188875179822;O;54/1;6.3;27.01.2014;> 8 Jahre 188 Tage;7;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:43:20
-123;48;498992252105;O;46/1;6.3;27.01.2014;> 8 Jahre 188 Tage;12;9;-;3;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:43:13
-123;49;878935614685;O;53/1;6.3;27.01.2014;> 8 Jahre 188 Tage;12;6;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:44:38
-123;50;937792481770;O;55/1;6.3;27.01.2014;> 8 Jahre 188 Tage;8;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:44:59
-123;51;732597710324;O;54/2;6.3;27.01.2014;> 8 Jahre 188 Tage;9;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:44:15
-123;52;982833538516;O;56/1;6.3;27.01.2014;> 8 Jahre 188 Tage;8;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:44:27
-123;53;214213150431;O;60/1;6.3;27.01.2014;> 8 Jahre 188 Tage;14;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:45:56
-123;54;569444891185;O;6/4;6.3;27.01.2014;> 8 Jahre 188 Tage;12;10;-;26;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:45:19
-123;55;430438038102;O;6/5;6.3;27.01.2014;> 8 Jahre 188 Tage;11;8;-;11;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:45:27
-123;56;832511157133;O;6/6;6.3;27.01.2014;> 8 Jahre 188 Tage;10;8;-;20;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:45:38
-131;1;105811110237;O;66/1;6.3;27.01.2014;> 8 Jahre 188 Tage;20;9;-;3;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:58:58
-131;4;872734266158;O;68/2;6.3;27.01.2014;> 8 Jahre 188 Tage;9;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:58:54
-131;6;583328951271;O;63/2;6.3;27.01.2014;> 8 Jahre 188 Tage;14;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:59:10
-131;8;866120981285;O;63/1;6.3;27.01.2014;> 8 Jahre 188 Tage;10;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:59:06
-131;10;923478574175;O;66/2;6.3;27.01.2014;> 8 Jahre 188 Tage;10;8;-;3;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:59:51
-131;12;135957341465;O;68/1;6.3;27.01.2014;> 8 Jahre 188 Tage;11;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:59:07
-132;1;908698336055;O;74/1;6.3;27.01.2014;> 8 Jahre 188 Tage;12;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:54:59
-132;2;903010889490;O;73/2;6.3;27.01.2014;> 8 Jahre 188 Tage;15;8;-;13;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:54:35
-132;3;270319565701;O;73/3;6.3;27.01.2014;> 8 Jahre 188 Tage;17;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:54:09
-132;4;462435395867;O;73/1;6.3;27.01.2014;> 8 Jahre 188 Tage;11;9;-;20;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:54:44
-132;6;301146513533;O;74/2;6.3;27.01.2014;> 8 Jahre 188 Tage;11;7;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:54:16
-132;8;231163261653;O;70/2;6.3;27.01.2014;> 8 Jahre 188 Tage;9;8;-;3;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:55:29
-132;9;874025818283;O;70/1;6.3;27.01.2014;> 8 Jahre 188 Tage;10;11;-;3;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:55:09
-133;19;492189301893;O;78/3;6.3;27.01.2014;> 8 Jahre 188 Tage;13;11;-;35;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:21:58
-133;20;940422137252;O;79/1;6.3;27.01.2014;> 8 Jahre 188 Tage;10;9;-;7;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:21:36
-133;21;985958291876;O;78/1;6.3;27.01.2014;> 8 Jahre 188 Tage;11;8;-;32;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:21:33
-133;23;606100962896;O;79/2;6.3;27.01.2014;> 8 Jahre 188 Tage;12;8;-;1;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:21:55
-133;25;256833470737;O;75/2;6.3;27.01.2014;> 8 Jahre 188 Tage;14;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:22:12
-133;26;938916638506;O;75/1;6.3;27.01.2014;> 8 Jahre 188 Tage;14;9;-;3;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:22:09
-133;27;300239493635;O;78/2;6.3;27.01.2014;> 8 Jahre 188 Tage;11;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:22:47
-133;28;729892416593;O;80/1;6.3;27.01.2014;> 8 Jahre 188 Tage;10;7;-;16;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:22:15
-133;29;179467072921;O;84/1;6.3;27.01.2014;> 8 Jahre 188 Tage;12;6;-;5;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:22:53
-133;30;633587095471;O;84/2;6.3;27.01.2014;> 8 Jahre 188 Tage;7;7;-;7;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:23:45
-133;33;215880011348;O;83/2;6.3;27.01.2014;> 8 Jahre 188 Tage;7;9;-;24;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:23:11
-133;34;175594268557;O;81/1;6.3;27.01.2014;> 8 Jahre 188 Tage;11;10;-;30;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:23:02
-133;35;271087297693;O;80/2;6.3;27.01.2014;> 8 Jahre 188 Tage;9;7;-;7;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:23:29
-113;60;969839770723;O;90/2;6.3;16.08.2015;> 8 Jahre 188 Tage;9;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:32:28
-113;61;532101751565;O;90/1;6.3;16.08.2015;> 8 Jahre 188 Tage;2;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:32:28
-113;5;425254745801;O;95/4;6.3;11.10.2012;> 8 Jahre 188 Tage;5;7;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:24:45
-113;6;182969518922;O;98/2;6.3;11.10.2012;> 8 Jahre 188 Tage;7;7;-;9;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:24:31
-113;7;752727637022;O;95/3;6.3;11.10.2012;> 8 Jahre 188 Tage;1;7;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:24:05
-113;9;655232690219;O;95/2;6.3;11.10.2012;> 8 Jahre 188 Tage;2;6;-;22;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:25:34
-113;49;130269061631;O;90/5;6.3;11.10.2012;> 8 Jahre 188 Tage;0;9;-;3;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:30:20
-113;50;361605412906;O;90/6;6.3;11.10.2012;> 8 Jahre 188 Tage;0;9;-;1;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:30:31
-113;51;652653422427;O;90/7;6.3;11.10.2012;> 8 Jahre 188 Tage;0;8;-;1;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:31:13
-113;53;867092292163;O;90/9;6.3;11.10.2012;> 8 Jahre 188 Tage;2;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:31:24
-113;54;983176622309;O;90/10;6.3;11.10.2012;> 8 Jahre 188 Tage;10;14;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:31:09
-113;56;888236760003;O;90/8;6.3;11.10.2012;> 8 Jahre 188 Tage;3;9;-;3;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:31:09
-113;57;483349325935;O;90/11;6.3;11.10.2012;> 8 Jahre 188 Tage;7;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:31:02
-113;58;447974914957;O;90/4;6.3;11.10.2012;> 8 Jahre 188 Tage;8;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:32:00
-113;59;310735200192;O;90/3;6.3;11.10.2012;> 8 Jahre 188 Tage;0;9;-;9;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:32:03
-113;35;345110696896;O;92/9;6.3;19.07.2013;> 8 Jahre 188 Tage;1;9;-;37;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:28:56
-113;38;513244128673;O;92/6;6.3;19.07.2013;> 8 Jahre 188 Tage;2;9;-;37;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:29:35
-113;42;989136597076;O;90/13;6.3;19.07.2013;> 8 Jahre 188 Tage;2;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:29:46
-113;44;986528956999;O;90/12;6.3;19.07.2013; 0 Std;9;11;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:29:48
-113;62;119973947361;O;94/2;6.3;19.07.2013;> 8 Jahre 188 Tage;1;4;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:32:25
-113;63;387731638231;O;94/1;6.3;19.07.2013;> 8 Jahre 188 Tage;1;4;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:33:28
-123;26;765901660752;O;30/3;6.3;19.07.2013;> 8 Jahre 188 Tage;8;7;-;3;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:39:33
-113;34;105653174531;O;88/1;6.3;18.12.2012;> 8 Jahre 188 Tage;8;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:28:35
-113;2;916994662706;O;99/1;6.3;15.02.2013;> 8 Jahre 188 Tage;6;6;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:23:02
-113;3;677312726952;O;99/2;6.3;15.02.2013;> 8 Jahre 188 Tage;7;6;-;7;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:24:20
-113;4;818678306848;O;99/3;6.3;15.02.2013;> 8 Jahre 188 Tage;9;7;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:24:24
-113;14;947334600639;O;95/6;6.3;15.02.2013;> 8 Jahre 188 Tage;5;5;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:25:21
-113;29;525465745986;O;85/2;6.3;15.02.2013;> 8 Jahre 188 Tage;11;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:27:43
-113;30;712274269836;O;88/2;6.3;15.02.2013;> 8 Jahre 188 Tage;10;8;-;5;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:27:21
-113;31;290211996952;O;88/4;6.3;15.02.2013;> 8 Jahre 188 Tage;6;8;-;9;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:28:02
-113;32;648896979491;O;88/3;6.3;15.02.2013;> 8 Jahre 188 Tage;10;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:28:55
-113;46;946490490651;O;92/10;6.3;15.02.2013;> 8 Jahre 188 Tage;5;7;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:30:20
-113;10;398083025824;O;95/1;6.3;25.12.2012;> 8 Jahre 188 Tage;0;6;-;22;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:25:05
-113;12;317197524914;O;98/1;6.3;25.12.2012;> 8 Jahre 188 Tage;5;6;-;1;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:25:28
-113;15;160824413124;O;95/5;6.3;25.12.2012;> 8 Jahre 188 Tage;7;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:25:30
-113;17;100410594923;O;87/7;6.3;25.12.2012;> 8 Jahre 188 Tage;7;7;-;28;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:25:22
-113;18;457422908197;O;87/1;6.3;25.12.2012;> 8 Jahre 188 Tage;8;8;-;33;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:26:39
-113;19;284878397414;O;87/2;6.3;25.12.2012;> 8 Jahre 188 Tage;6;8;-;1;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:26:24
-113;21;797541124201;O;87/4;6.3;25.12.2012;> 8 Jahre 188 Tage;14;9;-;7;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:26:20
-113;23;798568347209;O;87/5;6.3;25.12.2012;> 8 Jahre 188 Tage;9;9;-;11;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:26:35
-113;24;628842956963;O;85/1;6.3;25.12.2012;> 8 Jahre 188 Tage;8;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:26:26
-113;25;564955734283;O;86/1;6.3;25.12.2012;> 8 Jahre 188 Tage;11;9;-;24;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:27:33
-113;26;809144822130;O;85/5;6.3;25.12.2012;> 8 Jahre 188 Tage;7;7;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:27:06
-113;27;830113792882;O;85/4;6.3;25.12.2012;> 8 Jahre 188 Tage;1;7;-;3;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:27:38
-113;28;804106519820;O;85/3;6.3;25.12.2012;> 8 Jahre 188 Tage;6;7;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";12.03.2024 09:27:41
-123;83;121480841447;O;12/1;6.10;03.11.2012;343 Tage 10 Std;1;4;-;0;Melder in Ordnung;"";12.03.2024 09:52:12
-113;36;722909609162;O;92/8;6.10;03.11.2014;343 Tage  0 Std;5;3;-;0;Melder in Ordnung;"";12.03.2024 09:28:36
-113;37;621008974157;O;92/7;6.10;03.11.2014;341 Tage  9 Std;2;2;-;0;Melder in Ordnung;"";12.03.2024 09:29:57
-113;48;754709622882;O;92/1;6.10;03.11.2014;343 Tage 11 Std;4;3;-;0;Melder in Ordnung;"";12.03.2024 09:30:55
-132;7;161327969063;O;71/1;6.10;03.11.2014;343 Tage  8 Std;2;3;-;0;Melder in Ordnung;"";12.03.2024 09:55:45
-132;13;751491918456;O;41/2;6.10;03.11.2014;343 Tage 11 Std;1;1;-;0;Melder in Ordnung;"";12.03.2024 09:56:34
-132;30;760543141162;O;25/2;6.10;03.11.2014;343 Tage 10 Std;0;6;-;0;Melder in Ordnung;"";12.03.2024 09:58:20
-133;2;989392495162;O;43/1;6.10;03.11.2014;343 Tage  8 Std;2;3;-;0;Melder in Ordnung;"";12.03.2024 09:18:31
-133;6;973583594629;O;34/1;6.10;03.11.2014;343 Tage  8 Std;1;2;-;0;Melder in Ordnung;"";12.03.2024 09:19:39
-133;32;319953306882;O;83/1;6.10;03.11.2014;343 Tage  8 Std;2;2;-;0;Melder in Ordnung;"";12.03.2024 09:23:22
-113;39;603514036382;O;92/5;6.10;05.08.2014;343 Tage  4 Std;4;3;-;0;Melder in Ordnung;"";12.03.2024 09:29:13
-113;41;960344320127;O;92/4;6.10;05.08.2014;343 Tage  5 Std;3;3;-;0;Melder in Ordnung;"";12.03.2024 09:29:32
-113;45;299123868492;O;92/3;6.10;05.08.2014;343 Tage  5 Std;2;3;-;0;Melder in Ordnung;"";12.03.2024 09:30:21
-113;47;701873091358;O;92/2;6.10;05.08.2014;343 Tage  8 Std;5;3;-;0;Melder in Ordnung;"";12.03.2024 09:30:08
-131;5;779915551922;O;65/1;6.10;05.08.2014;343 Tage 11 Std;3;3;-;0;Melder in Ordnung;"";12.03.2024 09:59:58
-133;24;451243925039;O;76/1;6.10;05.08.2014;343 Tage  7 Std;3;3;-;0;Melder in Ordnung;"";12.03.2024 09:21:58

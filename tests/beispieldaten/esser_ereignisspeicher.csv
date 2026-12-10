@@ -1,7 +1,0 @@
-Nr.;Datum;Uhrzeit;Ereignis;Objekt 1;Objekt 2
-1;04.12.;10:00:00;TEST-ALARM;Gruppe: 1;Melder: 1
-2;04.12.;10:01:00;TEST-ALARM;Gruppe: 1;Melder: 2
-3;04.12.;10:02:00;TEST-ALARM;Gruppe: 1;Melder: 3
-4;04.12.;10:03:00;TEST-ALARM;Gruppe: 3;Melder: 1
-5;04.12.;10:04:00;TEST-ALARM;Gruppe: 99;Melder: 4
-9;04.12.;10:30:00;STÖRUNG;Gruppe: 2;Melder: 1

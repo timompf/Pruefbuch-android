@@ -1,263 +1,0 @@
-﻿Ltg.:;KA;Seriennummer;Typ;Gr/Mel;SW;Prod.-Datum;Betr.-Stunden;VAL;AL;Param.Nr.;Sensor;Hinweis für automatische Melder;Anzahl Störungen;Aktualisiert
-113;1;138114398567;TDIFF;87/6;?;--.--.----;?;?;?;-;"";"";"";18.05.2022 13:23:56
-113;8;4539840267;DKM;96/2;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:25:01
-113;11;4539839957;DKM;97/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:25:22
-113;13;4539842292;DKM;96/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:25:33
-113;16;4539840571;DKM;100/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:25:55
-113;20;138116864879;TDIFF;87/3;?;--.--.----;?;?;?;-;"";"";"";18.05.2022 13:26:29
-113;22;4539840984;DKM;100/2;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:26:40
-113;33;4539840953;DKM;89/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:28:29
-113;40;4539841035;DKM;93/2;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:29:32
-113;43;4539840342;DKM;93/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:29:54
-113;52;4539840533;DKM;91/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:31:18
-113;55;4539875702;DKM;91/2;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:31:40
-123;20;4538068990;DKM;101/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:38:22
-123;22;4538062929;DKM;101/2;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:38:39
-123;25;4538062851;DKM;105/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:39:10
-123;27;4538066262;DKM;105/2;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:39:25
-123;33;4539652174;DKM;61/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:40:45
-123;39;4304799448;4Gr/2Rel;902/1;?;--.--.----;?;-;-;"";"";"";"";18.05.2022 13:42:09
-123;45;4539652785;DKM;57/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:43:32
-123;47;4539652471;DKM;49/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:43:48
-123;61;138110252689;TDIFF;10/6;?;--.--.----;?;?;?;-;"";"";"";18.05.2022 13:47:25
-123;67;4537861479;DKM;106/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:48:49
-123;82;4537817766;DKM;103/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:52:38
-123;84;4537816240;DKM;102/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:52:53
-123;85;4537816219;DKM;104/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:52:53
-123;89;4537859896;DKM;104/3;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:53:43
-123;90;4538066446;DKM;104/2;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:53:43
-123;93;4400210991;1 Gruppe;900/1;?;--.--.----;?;-;-;"";"";"";"";18.05.2022 13:54:15
-123;94;4400255398;1 Gruppe;900/2;?;--.--.----;?;-;-;"";"";"";"";18.05.2022 13:54:16
-131;2;4539652983;DKM;69/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:58:55
-131;3;4539652327;DKM;67/2;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:58:55
-131;7;4539651856;DKM;64/2;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:59:26
-131;9;4539652280;DKM;64/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:59:37
-131;11;4539653287;DKM;67/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:59:47
-131;14;4537452097;DKM;108/3;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 14:00:08
-131;17;4537432204;DKM;107/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 14:00:31
-131;18;4537642672;DKM;108/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 14:00:31
-131;22;4533110717;DKM;108/2;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 14:01:03
-131;24;4537817445;DKM;109/2;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 14:01:13
-131;28;4537831434;DKM;110/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 14:01:46
-131;30;4537815533;DKM;111/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 14:01:57
-131;35;4537816455;DKM;110/2;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 14:02:39
-131;36;4537816288;DKM;109/3;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 14:02:39
-131;39;4537859711;DKM;109/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 14:03:03
-132;5;4539653010;DKM;72/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:54:58
-132;18;4537830567;DKM;115/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:57:07
-132;23;4537859742;DKM;114/2;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:57:50
-132;26;4537817483;DKM;114/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:58:11
-132;28;4537829493;DKM;112/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:58:21
-132;29;4537817575;DKM;113/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:58:21
-133;1;4537860137;DKM;116/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:18:46
-133;3;4537860090;DKM;117/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:18:57
-133;13;4537859704;DKM;119/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:20:33
-133;17;4537860960;DKM;118/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:21:05
-133;22;4539653102;DKM;77/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:21:47
-133;31;4539652990;DKM;82/1;?;--.--.----;?;?;?;"";"";"";"";18.05.2022 13:23:13
-123;66;139111485427;O;13/2;6.0;14.06.2005;> 8 Jahre 188 Tage;7;9;-;16;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:48:33
-131;25;139111484031;O;16/1;6.0;14.06.2005;> 8 Jahre 188 Tage;29;16;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 14:01:13
-131;26;139111484093;O;16/2;6.0;14.06.2005;> 8 Jahre 188 Tage;8;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 14:01:24
-131;32;139111485120;O;40/2;6.0;14.06.2005;> 8 Jahre 188 Tage;7;9;-;10;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 14:02:08
-131;33;139111484895;O;40/1;6.0;14.06.2005;> 8 Jahre 188 Tage;7;7;-;5;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 14:02:18
-132;12;139111485137;O;26/1;6.0;14.06.2005;> 8 Jahre 188 Tage;15;9;-;15;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:56:03
-132;16;139111485694;O;29/3;6.0;14.06.2005;> 8 Jahre 188 Tage;3;5;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:56:45
-132;17;139111484178;O;29/4;6.0;14.06.2005;> 8 Jahre 188 Tage;9;10;-;7;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:56:57
-132;21;139111484017;O;42/1;6.0;14.06.2005;> 8 Jahre 188 Tage;3;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:57:28
-132;31;139111484062;O;25/1;6.0;14.06.2005;> 8 Jahre 188 Tage;12;9;-;45;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:58:31
-133;8;139111484192;O;33/2;6.0;14.06.2005;> 8 Jahre 188 Tage;3;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:19:39
-133;11;139111484239;O;37/1;6.0;14.06.2005;> 8 Jahre 188 Tage;11;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:20:11
-123;1;139111455642;O;3/3;6.0;15.06.2005;> 8 Jahre 188 Tage;9;11;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:33:16
-123;8;139111456328;O;2/1;6.0;15.06.2005;> 8 Jahre 188 Tage;7;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:35:11
-123;13;139111455444;O;2/4;6.0;15.06.2005;> 8 Jahre 188 Tage;7;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:36:29
-123;18;139111457981;O;4/2;6.0;15.06.2005;> 8 Jahre 188 Tage;7;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:37:50
-123;19;139111454386;O;4/1;6.0;15.06.2005;> 8 Jahre 188 Tage;7;7;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:38:05
-123;21;139111455604;O;5/1;6.0;15.06.2005;> 8 Jahre 188 Tage;9;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:38:22
-123;29;139111457448;O;14/2;6.0;15.06.2005;> 8 Jahre 188 Tage;8;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:39:43
-123;30;139111457141;O;14/1;6.0;15.06.2005;> 8 Jahre 188 Tage;6;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:39:56
-123;31;139111456403;O;14/3;6.0;15.06.2005;> 8 Jahre 188 Tage;7;11;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:40:13
-123;57;139111475862;O;9/1;6.0;15.06.2005;> 8 Jahre 188 Tage;7;10;-;1;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:46:16
-123;58;139111475886;O;9/2;6.0;15.06.2005;> 8 Jahre 188 Tage;4;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:46:35
-123;59;139111476685;O;9/3;6.0;15.06.2005;> 8 Jahre 188 Tage;3;11;-;1;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:46:53
-123;60;139111475190;O;9/4;6.0;15.06.2005;> 8 Jahre 188 Tage;4;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:47:07
-123;62;139111457257;O;10/5;6.0;15.06.2005;> 8 Jahre 188 Tage;1;9;-;5;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:47:25
-123;63;139111457172;O;10/3;6.0;15.06.2005;> 8 Jahre 188 Tage;3;11;-;15;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:47:42
-123;64;139111454997;O;10/1;6.0;15.06.2005;> 8 Jahre 188 Tage;16;9;-;22;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:47:58
-123;65;139111457820;O;13/1;6.0;15.06.2005;> 8 Jahre 188 Tage;9;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:48:16
-123;68;139111454096;O;10/2;6.0;15.06.2005;> 8 Jahre 188 Tage;9;9;-;28;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:48:50
-123;69;139111454829;O;10/4;6.0;15.06.2005;> 8 Jahre 188 Tage;7;9;-;17;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:49:05
-123;70;139111475145;O;11/5;6.0;15.06.2005;> 8 Jahre 188 Tage;5;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:49:22
-123;71;139111474803;O;11/4;6.0;15.06.2005;> 8 Jahre 188 Tage;10;10;-;20;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:49:39
-123;72;139111476050;O;11/3;6.0;15.06.2005;> 8 Jahre 188 Tage;12;10;-;1;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:49:53
-123;73;139111493019;O;11/2;6.0;15.06.2005;> 8 Jahre 188 Tage;10;10;-;2;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:50:11
-123;74;139111492616;O;11/1;6.0;15.06.2005;> 8 Jahre 188 Tage;15;11;-;8;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:50:29
-123;75;139111492982;O;12/2;6.0;15.06.2005;> 8 Jahre 188 Tage;12;10;-;26;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:50:45
-123;76;139111456205;O;7/3;6.0;15.06.2005;> 8 Jahre 188 Tage;13;10;-;1;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:51:00
-123;77;139111457134;O;7/2;6.0;15.06.2005;> 8 Jahre 188 Tage;1;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:51:18
-123;78;139111457967;O;7/1;6.0;15.06.2005;> 8 Jahre 188 Tage;11;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:51:33
-123;79;139111457493;O;6/1;6.0;15.06.2005;> 8 Jahre 188 Tage;3;10;-;30;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:51:49
-123;80;139111463487;O;6/2;6.0;15.06.2005;> 8 Jahre 188 Tage;9;10;-;21;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:52:04
-123;81;139111457479;O;6/3;6.0;15.06.2005;> 8 Jahre 188 Tage;9;10;-;28;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:52:20
-123;86;139111492944;O;15/2;6.0;15.06.2005;> 8 Jahre 188 Tage;19;12;-;13;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:52:53
-123;87;139111492937;O;15/1;6.0;15.06.2005;> 8 Jahre 188 Tage;9;10;-;11;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:53:07
-123;88;139111474865;O;15/3;6.0;15.06.2005;> 8 Jahre 188 Tage;14;12;-;15;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:53:24
-123;91;139111476616;O;8/2;6.0;15.06.2005;> 8 Jahre 188 Tage;18;11;-;22;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:53:43
-123;92;139111476241;O;8/1;6.0;15.06.2005;> 8 Jahre 188 Tage;10;10;-;29;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:53:58
-131;13;139111474971;O;20/1;6.0;15.06.2005;> 8 Jahre 188 Tage;8;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:59:57
-131;15;139111456861;O;23/1;6.0;15.06.2005;> 8 Jahre 188 Tage;29;13;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 14:00:08
-131;16;139111457424;O;39/1;6.0;15.06.2005;> 8 Jahre 188 Tage;3;9;-;37;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 14:00:19
-131;19;139111456984;O;21/2;6.0;15.06.2005;> 8 Jahre 188 Tage;3;12;-;1;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 14:00:31
-131;20;139111456496;O;21/1;6.0;15.06.2005;> 8 Jahre 188 Tage;11;11;-;19;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 14:00:41
-131;21;139111457431;O;22/1;6.0;15.06.2005;> 8 Jahre 188 Tage;6;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 14:00:52
-131;23;139111456106;O;39/2;6.0;15.06.2005;> 8 Jahre 188 Tage;3;9;-;30;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 14:01:03
-131;27;139111457417;O;16/3;6.0;15.06.2005;> 8 Jahre 188 Tage;12;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 14:01:35
-131;29;139111456342;O;17/1;6.0;15.06.2005;> 8 Jahre 188 Tage;29;16;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 14:01:46
-131;31;139111463555;O;18/1;6.0;15.06.2005;> 8 Jahre 188 Tage;5;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 14:01:57
-131;34;139111457462;O;17/2;6.0;15.06.2005;> 8 Jahre 188 Tage;13;9;-;9;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 14:02:28
-131;37;139111455963;O;19/2;6.0;15.06.2005;> 8 Jahre 188 Tage;5;10;-;23;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 14:02:40
-131;38;139111457004;O;19/1;6.0;15.06.2005;> 8 Jahre 188 Tage;11;9;-;20;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 14:02:51
-132;10;139111463562;O;27/1;6.0;15.06.2005;> 8 Jahre 188 Tage;15;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:55:42
-132;11;139111457028;O;24/1;6.0;15.06.2005;> 8 Jahre 188 Tage;6;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:55:52
-132;14;139111456267;O;29/1;6.0;15.06.2005;> 8 Jahre 188 Tage;9;10;-;5;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:56:24
-132;15;139111457592;O;29/2;6.0;15.06.2005;> 8 Jahre 188 Tage;0;9;-;5;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:56:35
-132;19;139111457127;O;31/1;6.0;15.06.2005;> 8 Jahre 188 Tage;4;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:57:07
-132;20;139111457318;O;42/2;6.0;15.06.2005;> 8 Jahre 188 Tage;4;10;-;5;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:57:17
-132;22;139111456199;O;29/5;6.0;15.06.2005;> 8 Jahre 188 Tage;13;9;-;9;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:57:40
-132;24;139111456786;O;28/2;6.0;15.06.2005;> 8 Jahre 188 Tage;8;9;-;18;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:57:50
-132;25;139111456755;O;28/1;6.0;15.06.2005;> 8 Jahre 188 Tage;7;10;-;26;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:58:00
-132;27;139111456380;O;41/1;6.0;15.06.2005;> 8 Jahre 188 Tage;10;9;-;35;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:58:11
-133;4;139111457936;O;35/2;6.0;15.06.2005;> 8 Jahre 188 Tage;9;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:18:57
-133;5;139111457509;O;35/1;6.0;15.06.2005;> 8 Jahre 188 Tage;18;9;-;2;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:19:07
-133;7;139111456502;O;33/1;6.0;15.06.2005;> 8 Jahre 188 Tage;8;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:19:29
-133;9;139111456250;O;38/1;6.0;15.06.2005;> 8 Jahre 188 Tage;7;7;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:19:49
-133;10;139111457011;O;38/2;6.0;15.06.2005;> 8 Jahre 188 Tage;8;7;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:20:00
-133;12;139111463517;O;44/1;6.0;15.06.2005;> 8 Jahre 188 Tage;2;10;-;1;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:20:21
-133;14;139111456854;O;36/3;6.0;15.06.2005;> 8 Jahre 188 Tage;5;9;-;5;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:20:33
-133;15;139111456595;O;36/2;6.0;15.06.2005;> 8 Jahre 188 Tage;1;9;-;3;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:20:43
-133;16;139111456519;O;36/1;6.0;15.06.2005;> 8 Jahre 188 Tage;12;10;-;3;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:20:53
-133;18;139111456540;O;32/1;6.0;15.06.2005;> 8 Jahre 188 Tage;10;9;-;2;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:21:05
-123;2;139113288354;O;1/4;6.0;03.10.2005;> 8 Jahre 188 Tage;0;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:33:34
-123;3;139113288323;O;1/3;6.0;03.10.2005;> 8 Jahre 188 Tage;8;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:33:48
-123;4;139113288675;O;1/2;6.0;03.10.2005;> 8 Jahre 188 Tage;2;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:34:06
-123;5;139113287203;O;1/1;6.0;03.10.2005;> 8 Jahre 188 Tage;12;14;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:34:21
-123;6;139113288293;O;1/5;6.0;03.10.2005;> 8 Jahre 188 Tage;12;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:34:38
-123;7;139113288651;O;1/6;6.0;03.10.2005;> 8 Jahre 188 Tage;2;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:34:54
-123;9;139113288149;O;3/1;6.0;03.10.2005;> 8 Jahre 188 Tage;5;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:35:26
-123;10;139113287258;O;2/2;6.0;03.10.2005;> 8 Jahre 188 Tage;14;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:35:40
-123;11;139113287692;O;3/2;6.0;03.10.2005;> 8 Jahre 188 Tage;14;11;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:35:55
-123;12;139113287326;O;2/3;6.0;03.10.2005;> 8 Jahre 188 Tage;7;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:36:13
-123;14;139113285957;O;4/3;6.0;03.10.2005;> 8 Jahre 188 Tage;10;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:36:46
-123;15;139113288347;O;4/4;6.0;03.10.2005;> 8 Jahre 188 Tage;9;11;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:37:04
-123;16;139113287319;O;4/5;6.0;03.10.2005;> 8 Jahre 188 Tage;12;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:37:18
-123;17;139113288385;O;4/6;6.0;03.10.2005;> 8 Jahre 188 Tage;11;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:37:36
-123;23;139113287715;O;5/2;6.0;03.10.2005;> 8 Jahre 188 Tage;5;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:38:39
-123;24;139113288088;O;30/1;6.0;03.10.2005;> 8 Jahre 188 Tage;1;13;-;12;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:38:54
-123;28;139113288361;O;30/2;6.0;03.10.2005;> 8 Jahre 188 Tage;17;11;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:39:25
-123;32;139122865843;O;62/1;6.3;11.01.2007;> 8 Jahre 188 Tage;11;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:40:32
-123;34;139122865669;O;58/1;6.3;11.01.2007;> 8 Jahre 188 Tage;10;8;-;11;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:40:45
-123;35;139122777818;O;59/1;6.3;11.01.2007;> 8 Jahre 188 Tage;8;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:41:01
-123;36;139122866437;O;45/1;6.3;11.01.2007;> 8 Jahre 188 Tage;12;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:41:17
-123;37;139122859156;O;46/2;6.3;11.01.2007;> 8 Jahre 188 Tage;10;12;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:41:34
-123;38;139122858814;O;47/1;6.3;11.01.2007;> 8 Jahre 188 Tage;11;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:41:51
-123;40;139122866321;O;48/1;6.3;11.01.2007;> 8 Jahre 188 Tage;17;11;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:42:09
-123;41;139122866277;O;48/2;6.3;11.01.2007;> 8 Jahre 188 Tage;12;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:42:26
-123;42;139122866383;O;50/1;6.3;11.01.2007;> 8 Jahre 188 Tage;14;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:42:42
-123;43;139122866147;O;51/1;6.3;11.01.2007;> 8 Jahre 188 Tage;15;15;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:42:59
-123;44;139122866055;O;52/1;6.3;11.01.2007;> 8 Jahre 188 Tage;11;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:43:17
-123;46;139122865676;O;54/1;6.3;11.01.2007;> 8 Jahre 188 Tage;7;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:43:33
-123;48;139122859491;O;46/1;6.3;11.01.2007;> 8 Jahre 188 Tage;12;9;-;3;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:43:48
-123;49;139122860350;O;53/1;6.3;11.01.2007;> 8 Jahre 188 Tage;12;6;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:44:03
-123;50;139122861050;O;55/1;6.3;11.01.2007;> 8 Jahre 188 Tage;8;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:44:18
-123;51;139122853024;O;54/2;6.3;11.01.2007;> 8 Jahre 188 Tage;9;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:44:35
-123;52;139122850771;O;56/1;6.3;11.01.2007;> 8 Jahre 188 Tage;8;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:44:53
-123;53;139122866109;O;60/1;6.3;11.01.2007;> 8 Jahre 188 Tage;14;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:45:08
-123;54;139122865904;O;6/4;6.3;11.01.2007;> 8 Jahre 188 Tage;12;10;-;26;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:45:25
-123;55;139122866086;O;6/5;6.3;11.01.2007;> 8 Jahre 188 Tage;11;8;-;11;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:45:43
-123;56;139122865690;O;6/6;6.3;11.01.2007;> 8 Jahre 188 Tage;10;8;-;20;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:45:59
-131;1;139122866444;O;66/1;6.3;11.01.2007;> 8 Jahre 188 Tage;20;9;-;3;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:58:44
-131;4;139122866222;O;68/2;6.3;11.01.2007;> 8 Jahre 188 Tage;9;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:58:55
-131;6;139122865355;O;63/2;6.3;11.01.2007;> 8 Jahre 188 Tage;14;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:59:16
-131;8;139122865621;O;63/1;6.3;11.01.2007;> 8 Jahre 188 Tage;10;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:59:26
-131;10;139122859453;O;66/2;6.3;11.01.2007;> 8 Jahre 188 Tage;10;8;-;3;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:59:37
-131;12;139122859026;O;68/1;6.3;11.01.2007;> 8 Jahre 188 Tage;11;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:59:47
-132;1;139122866017;O;74/1;6.3;11.01.2007;> 8 Jahre 188 Tage;12;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:54:16
-132;2;139122860077;O;73/2;6.3;11.01.2007;> 8 Jahre 188 Tage;15;8;-;13;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:54:27
-132;3;139122865935;O;73/3;6.3;11.01.2007;> 8 Jahre 188 Tage;17;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:54:37
-132;4;139122859118;O;73/1;6.3;11.01.2007;> 8 Jahre 188 Tage;11;9;-;20;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:54:47
-132;6;139122866420;O;74/2;6.3;11.01.2007;> 8 Jahre 188 Tage;11;7;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:54:58
-132;8;139122866352;O;70/2;6.3;11.01.2007;> 8 Jahre 188 Tage;9;8;-;3;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:55:19
-132;9;139122858937;O;70/1;6.3;11.01.2007;> 8 Jahre 188 Tage;10;11;-;3;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:55:31
-133;19;139122866130;O;78/3;6.3;11.01.2007;> 8 Jahre 188 Tage;13;11;-;35;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:21:16
-133;20;139122858692;O;79/1;6.3;11.01.2007;> 8 Jahre 188 Tage;10;9;-;7;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:21:26
-133;21;139122858944;O;78/1;6.3;11.01.2007;> 8 Jahre 188 Tage;11;8;-;32;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:21:36
-133;23;139122865836;O;79/2;6.3;11.01.2007;> 8 Jahre 188 Tage;12;8;-;1;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:21:47
-133;25;139122865782;O;75/2;6.3;11.01.2007;> 8 Jahre 188 Tage;14;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:22:08
-133;26;139122860138;O;75/1;6.3;11.01.2007;> 8 Jahre 188 Tage;14;9;-;3;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:22:19
-133;27;139122858784;O;78/2;6.3;11.01.2007;> 8 Jahre 188 Tage;11;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:22:29
-133;28;139122859040;O;80/1;6.3;11.01.2007;> 8 Jahre 188 Tage;10;7;-;16;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:22:39
-133;29;139122866079;O;84/1;6.3;11.01.2007;> 8 Jahre 188 Tage;12;6;-;5;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:22:51
-133;30;139122865829;O;84/2;6.3;11.01.2007;> 8 Jahre 188 Tage;7;7;-;7;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:23:02
-133;33;139122865416;O;83/2;6.3;11.01.2007;> 8 Jahre 188 Tage;7;9;-;24;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:23:24
-133;34;139122865775;O;81/1;6.3;11.01.2007;> 8 Jahre 188 Tage;11;10;-;30;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:23:35
-133;35;139122866208;O;80/2;6.3;11.01.2007;> 8 Jahre 188 Tage;9;7;-;7;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:23:45
-113;60;139136456457;O;90/2;6.3;26.06.2008;> 8 Jahre 188 Tage;9;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:32:24
-113;61;139136456587;O;90/1;6.3;26.06.2008;> 8 Jahre 188 Tage;2;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:32:44
-113;5;139136520288;O;95/4;6.3;27.06.2008;> 8 Jahre 188 Tage;5;7;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:24:27
-113;6;139136520103;O;98/2;6.3;27.06.2008;> 8 Jahre 188 Tage;7;7;-;9;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:24:39
-113;7;139136517141;O;95/3;6.3;27.06.2008;> 8 Jahre 188 Tage;1;7;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:24:49
-113;9;139136520585;O;95/2;6.3;27.06.2008;> 8 Jahre 188 Tage;2;6;-;22;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:25:01
-113;49;139136516489;O;90/5;6.3;27.06.2008;> 8 Jahre 188 Tage;0;9;-;3;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:30:47
-113;50;139136520677;O;90/6;6.3;27.06.2008;> 8 Jahre 188 Tage;0;9;-;1;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:30:58
-113;51;139136520806;O;90/7;6.3;27.06.2008;> 8 Jahre 188 Tage;0;8;-;1;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:31:08
-113;53;139136517172;O;90/9;6.3;27.06.2008;> 8 Jahre 188 Tage;2;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:31:19
-113;54;139136516076;O;90/10;6.3;27.06.2008;> 8 Jahre 188 Tage;10;14;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:31:29
-113;56;139136520615;O;90/8;6.3;27.06.2008;> 8 Jahre 188 Tage;3;9;-;3;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:31:40
-113;57;139136520325;O;90/11;6.3;27.06.2008;> 8 Jahre 188 Tage;7;10;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:31:52
-113;58;139136516342;O;90/4;6.3;27.06.2008;> 8 Jahre 188 Tage;8;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:32:04
-113;59;139136518308;O;90/3;6.3;27.06.2008;> 8 Jahre 188 Tage;0;9;-;9;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:32:14
-113;35;139136813427;O;92/9;6.3;10.07.2008;> 8 Jahre 188 Tage;1;9;-;37;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:28:40
-113;38;139136813199;O;92/6;6.3;10.07.2008;> 8 Jahre 188 Tage;2;9;-;37;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:29:12
-113;42;139136815322;O;90/13;6.3;10.07.2008;> 8 Jahre 188 Tage;2;9;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:29:44
-113;44;139136813410;O;90/12;6.3;10.07.2008; 0 Std;9;11;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:29:54
-113;62;139136813137;O;94/2;6.3;10.07.2008;> 8 Jahre 188 Tage;1;4;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:32:54
-113;63;139136813236;O;94/1;6.3;10.07.2008;> 8 Jahre 188 Tage;1;4;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:33:04
-123;26;139136812734;O;30/3;6.3;10.07.2008;> 8 Jahre 188 Tage;8;7;-;3;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:39:10
-113;34;139139352886;O;88/1;6.3;15.10.2008;> 8 Jahre 188 Tage;8;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:28:29
-113;2;139139435725;O;99/1;6.3;16.10.2008;> 8 Jahre 188 Tage;6;6;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:23:56
-113;3;139139435800;O;99/2;6.3;16.10.2008;> 8 Jahre 188 Tage;7;6;-;7;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:24:07
-113;4;139139434933;O;99/3;6.3;16.10.2008;> 8 Jahre 188 Tage;9;7;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:24:17
-113;14;139139444260;O;95/6;6.3;16.10.2008;> 8 Jahre 188 Tage;5;5;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:25:33
-113;29;139139435473;O;85/2;6.3;16.10.2008;> 8 Jahre 188 Tage;11;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:27:45
-113;30;139139435534;O;88/2;6.3;16.10.2008;> 8 Jahre 188 Tage;10;8;-;5;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:27:56
-113;31;139139439341;O;88/4;6.3;16.10.2008;> 8 Jahre 188 Tage;6;8;-;9;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:28:08
-113;32;139139435145;O;88/3;6.3;16.10.2008;> 8 Jahre 188 Tage;10;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:28:19
-113;46;139103266782;O;92/10;6.3;16.10.2008;> 8 Jahre 188 Tage;5;7;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:30:15
-113;10;139140863913;O;95/1;6.3;16.12.2008;> 8 Jahre 188 Tage;0;6;-;22;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:25:12
-113;12;139140863920;O;98/1;6.3;16.12.2008;> 8 Jahre 188 Tage;5;6;-;1;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:25:23
-113;15;139140867768;O;95/5;6.3;16.12.2008;> 8 Jahre 188 Tage;7;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:25:44
-113;17;139140867140;O;87/7;6.3;16.12.2008;> 8 Jahre 188 Tage;7;7;-;28;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:25:55
-113;18;139140864033;O;87/1;6.3;16.12.2008;> 8 Jahre 188 Tage;8;8;-;33;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:26:06
-113;19;139140863500;O;87/2;6.3;16.12.2008;> 8 Jahre 188 Tage;6;8;-;1;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:26:17
-113;21;139140864552;O;87/4;6.3;16.12.2008;> 8 Jahre 188 Tage;14;9;-;7;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:26:29
-113;23;139140867133;O;87/5;6.3;16.12.2008;> 8 Jahre 188 Tage;9;9;-;11;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:26:40
-113;24;139140867805;O;85/1;6.3;16.12.2008;> 8 Jahre 188 Tage;8;8;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:26:51
-113;25;139140864101;O;86/1;6.3;16.12.2008;> 8 Jahre 188 Tage;11;9;-;24;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:27:02
-113;26;139140864569;O;85/5;6.3;16.12.2008;> 8 Jahre 188 Tage;7;7;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:27:13
-113;27;139140867386;O;85/4;6.3;16.12.2008;> 8 Jahre 188 Tage;1;7;-;3;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:27:24
-113;28;139140863838;O;85/3;6.3;16.12.2008;> 8 Jahre 188 Tage;6;7;-;0;"Melder muß getauscht werdenDie Nutzungsdauer des Melders überschreitet 8 Jahre.";"";18.05.2022 13:27:35
-123;83;139130483626;O;12/1;6.10;26.02.2020;343 Tage 10 Std;1;4;-;0;Melder in Ordnung;"";18.05.2022 13:52:38
-113;36;139143819948;O;92/8;6.10;04.05.2021;343 Tage  0 Std;5;3;-;0;Melder in Ordnung;"";18.05.2022 13:28:50
-113;37;139143819962;O;92/7;6.10;04.05.2021;341 Tage  9 Std;2;2;-;0;Melder in Ordnung;"";18.05.2022 13:29:01
-113;48;139143863224;O;92/1;6.10;04.05.2021;343 Tage 11 Std;4;3;-;0;Melder in Ordnung;"";18.05.2022 13:30:36
-132;7;139143863118;O;71/1;6.10;04.05.2021;343 Tage  8 Std;2;3;-;0;Melder in Ordnung;"";18.05.2022 13:55:08
-132;13;139143863132;O;41/2;6.10;04.05.2021;343 Tage 11 Std;1;1;-;0;Melder in Ordnung;"";18.05.2022 13:56:13
-132;30;139143862579;O;25/2;6.10;04.05.2021;343 Tage 10 Std;0;6;-;0;Melder in Ordnung;"";18.05.2022 13:58:21
-133;2;139143863187;O;43/1;6.10;04.05.2021;343 Tage  8 Std;2;3;-;0;Melder in Ordnung;"";18.05.2022 13:18:46
-133;6;139143867611;O;34/1;6.10;04.05.2021;343 Tage  8 Std;1;2;-;0;Melder in Ordnung;"";18.05.2022 13:19:18
-133;32;139143820043;O;83/1;6.10;04.05.2021;343 Tage  8 Std;2;2;-;0;Melder in Ordnung;"";18.05.2022 13:23:13
-113;39;139143954090;O;92/5;6.10;07.05.2021;343 Tage  4 Std;4;3;-;0;Melder in Ordnung;"";18.05.2022 13:29:22
-113;41;139143954502;O;92/4;6.10;07.05.2021;343 Tage  5 Std;3;3;-;0;Melder in Ordnung;"";18.05.2022 13:29:32
-113;45;139143953796;O;92/3;6.10;07.05.2021;343 Tage  5 Std;2;3;-;0;Melder in Ordnung;"";18.05.2022 13:30:04
-113;47;139143955851;O;92/2;6.10;07.05.2021;343 Tage  8 Std;5;3;-;0;Melder in Ordnung;"";18.05.2022 13:30:25
-131;5;139143954496;O;65/1;6.10;07.05.2021;343 Tage 11 Std;3;3;-;0;Melder in Ordnung;"";18.05.2022 13:59:06
-133;24;139143953673;O;76/1;6.10;07.05.2021;343 Tage  7 Std;3;3;-;0;Melder in Ordnung;"";18.05.2022 13:21:57

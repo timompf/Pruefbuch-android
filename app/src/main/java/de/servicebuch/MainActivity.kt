@@ -64,8 +64,9 @@ class MainActivity : AppCompatActivity() {
         web.webViewClient = object : WebViewClient() {
             override fun shouldOverrideUrlLoading(v: WebView, r: WebResourceRequest): Boolean {
                 if (r.url.host == "127.0.0.1") return false
-                // Telefonnummern und Mail-Adressen der Ansprechpartner öffnen die passende App; andere fremde Adressen werden nicht geladen
-                if (r.url.scheme == "tel" || r.url.scheme == "mailto") try { startActivity(Intent(Intent.ACTION_VIEW, r.url)) } catch (_: Exception) {}
+                // Telefonnummern, Mail-Adressen und Kartenverweise (Knopf „Karte“ an der Anschrift, geo:) öffnen die passende App;
+                // andere fremde Adressen werden nicht geladen. Ohne passende App geschieht nichts.
+                if (r.url.scheme == "tel" || r.url.scheme == "mailto" || r.url.scheme == "geo") try { startActivity(Intent(Intent.ACTION_VIEW, r.url)) } catch (_: Exception) {}
                 return true
             }
         }

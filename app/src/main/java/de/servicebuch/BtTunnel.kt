@@ -20,7 +20,7 @@ import java.util.UUID
 import kotlin.concurrent.thread
 
 /**
- * Bluetooth-Weg zum Server (seit 1.5.1, wie im Service Assistant). Öffnet einen lokalen Port (nur 127.0.0.1); jede Verbindung darauf wird
+ * Bluetooth-Weg zum Server (seit 1.5.1). Öffnet einen lokalen Port (nur 127.0.0.1); jede Verbindung darauf wird
  * als serielle Bluetooth-Verbindung (RFCOMM) zum gekoppelten PC weitergereicht. Der Abgleich (Python, kopplung.py) spricht darüber dasselbe
  * wie im Netzwerk – Bluetooth transportiert nur die Bytes. Gegenstück am PC: lib/btbruecke.py.
  * Verbindungsaufbau: zuerst über die Dienstkennung (Windows meldet sie an), sonst direkt über den RFCOMM-Kanal (Linux, Standard 22) –

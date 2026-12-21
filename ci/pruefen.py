@@ -1,6 +1,6 @@
-"""Prüfungen am App-Projekt (früher Teil von tests/sicherheit_test.py des Hauptprogramms): kein Kennwort des Signaturschlüssels im Quelltext,
-Lauf auf GitHub nimmt den Schlüssel aus den Secrets, HOST_REF gesetzt. Aufruf: python ci/pruefen.py"""
-import os, re, sys
+"""Prüfungen am App-Projekt (früher Teil von tests/sicherheit_test.py des Hauptprogramms): kein Signaturschlüssel und kein Kennwort im
+Repository (das Repository ist öffentlich), Lauf auf GitHub nimmt den Schlüssel nur aus den Secrets, HOST_REF gesetzt. Aufruf: python ci/pruefen.py"""
+import os, re, subprocess, sys
 B = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 fehler = []
 def ok(b, t):
@@ -10,4 +10,27 @@ ok(not re.search(r'(storePassword|keyPassword)\s*=\s*"', g), "kein Kennwort des 
 w = open(os.path.join(B, ".github", "workflows", "apk.yml"), encoding="utf-8").read()
 ok("SB_KEYSTORE_B64" in w and "secrets." in w, "Lauf auf GitHub nimmt den Schlüssel aus den Secrets")
 ok(open(os.path.join(B, "HOST_REF"), encoding="utf-8").read().strip() != "", "HOST_REF nennt den Stand des Hauptprogramms")
+ok(not re.search(r'keystore/|signatur\.properties|storePassword\s*=\s*sb', g), "build.gradle.kts greift auf keinen Schlüssel im Repository zurück")
+ok(re.search(r'exit 1', w[w.find("name: Signaturschlüssel"):w.find("name: APK bauen")]) is not None, "ohne Signatur-Secrets kein Release (Lauf bricht ab)")
+
+# Vertrauliches: verbotene Dateiarten und Inhalte in allen eingecheckten Dateien
+VERBOTEN = re.compile(r'(^|/)(keystore/|Fachwissen/|signatur\.properties$|\.env(\..*)?$|GitHub-Secrets[^/]*$)|\.(jks|keystore|p12|pfx|pem|key|p8)$', re.I)
+INHALT = [
+    (re.compile(rb'-----BEGIN [A-Z ]*PRIVATE KEY-----'), "privater Schlüssel"),
+    (re.compile(rb'\b(gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,})'), "GitHub-Token"),
+    (re.compile(rb'(?im)\b(store|key)Pass(word)?\s*[=:]\s*["\']?[^\s"\'(){}$]{4,}["\']?\s*$'), "Kennwort eines Schlüssels"),
+]
+try:
+    dateien = subprocess.run(["git", "-C", B, "ls-files", "-z"], capture_output=True, check=True).stdout.decode("utf-8").split("\0")
+except (OSError, subprocess.CalledProcessError):
+    dateien = []
+ok(bool(dateien), "Dateiliste aus git gelesen")
+for f in filter(None, dateien):
+    ok(not VERBOTEN.search(f), "keine verbotene Datei im Repository: " + f) if VERBOTEN.search(f) else None
+    pfad = os.path.join(B, f)
+    if os.path.isfile(pfad) and os.path.getsize(pfad) < 5_000_000 and f != "ci/pruefen.py":
+        d = open(pfad, "rb").read()
+        for r, art in INHALT:
+            if r.search(d): ok(False, "%s in %s" % (art, f))
+ok(True, "%d eingecheckte Dateien auf Schlüssel, Tokens und verbotene Dateiarten geprüft" % len([f for f in dateien if f]))
 sys.exit(1 if fehler else 0)

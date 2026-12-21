@@ -9,4 +9,4 @@
 - [ ] neue/geänderte Funktionen haben Tests (zuerst rot, dann grün)
 - [ ] `AENDERUNGEN.md` unter „Unveröffentlicht“ ergänzt
 - [ ] Programmänderungen stattdessen in Pruefbuch-Host
-- [ ] keine Kundendaten, Kennwörter oder Schlüssel im Commit
+- [ ] keine Kundendaten, Kennwörter, Schlüssel, Tokens oder Dateien aus „Fachwissen“ im Commit (Repository ist öffentlich)

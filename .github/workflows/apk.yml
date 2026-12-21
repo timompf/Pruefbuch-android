@@ -1,7 +1,8 @@
 name: Android-APK bauen
 # Baut die App mit dem Hauptprogramm aus Pruefbuch-Host (Stand: Datei HOST_REF, beim Anstoß aus Pruefbuch-Host der mitgegebene Stand).
 # Pull Request: nur bauen und prüfen. Push auf main, Anstoß aus Pruefbuch-Host oder von Hand: zusätzlich Release v<VERSION> mit der APK.
-# Secret HOST_TOKEN: Token mit Lesezugriff auf Pruefbuch-Host (privates Repository).
+# Secrets: HOST_TOKEN (Lesezugriff auf Pruefbuch-Host), SB_KEYSTORE_B64/SB_KEYSTORE_PW/SB_KEY_ALIAS/SB_KEY_PW (Signaturschlüssel, siehe MITARBEIT.md).
+# Dieses Repository ist öffentlich: keine Schlüssel, Kennwörter, Kundendaten oder Herstellerdateien einchecken (ci/pruefen.py prüft das).
 on:
   push:
     branches: [main]
@@ -50,18 +51,21 @@ jobs:
           python ci/pruefen.py
           python -m py_compile host/server.py host/geraet.py host/lib/*.py app/src/main/python/*.py
           PYTHONPATH=host:host/lib:app/src/main/python python ci/smoke.py
-      - name: Signaturschlüssel (aus den Repository-Secrets, sonst bisheriger Schlüssel)
+      - name: Signaturschlüssel (nur aus den Repository-Secrets)
         env:
           SB_KEYSTORE_B64: ${{ secrets.SB_KEYSTORE_B64 }}
           SB_KEYSTORE_PW: ${{ secrets.SB_KEYSTORE_PW }}
           SB_KEY_ALIAS: ${{ secrets.SB_KEY_ALIAS }}
           SB_KEY_PW: ${{ secrets.SB_KEY_PW }}
         run: |
-          if [ -n "$SB_KEYSTORE_B64" ]; then
+          if [ -n "$SB_KEYSTORE_B64" ] && [ -n "$SB_KEYSTORE_PW" ] && [ -n "$SB_KEY_ALIAS" ] && [ -n "$SB_KEY_PW" ]; then
             echo "$SB_KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/sb.jks"
             { echo "SB_KEYSTORE=$RUNNER_TEMP/sb.jks"; echo "SB_KEYSTORE_PW=$SB_KEYSTORE_PW"; echo "SB_KEY_ALIAS=$SB_KEY_ALIAS"; echo "SB_KEY_PW=$SB_KEY_PW"; } >> "$GITHUB_ENV"
+          elif [ "${{ github.event_name }}" = "pull_request" ]; then
+            echo "::warning::Keine Signatur-Secrets: Probebau mit Debug-Schlüssel (nicht zum Verteilen)."
           else
-            echo "::warning::Signatur mit dem bisherigen Schlüssel aus dem Repository. Neuen Schlüssel als Secrets hinterlegen (keystore/LIES-MICH.txt)."
+            echo "::error::Signatur-Secrets fehlen (SB_KEYSTORE_B64, SB_KEYSTORE_PW, SB_KEY_ALIAS, SB_KEY_PW) – kein Release ohne festen Schlüssel. Siehe MITARBEIT.md."
+            exit 1
           fi
       - name: APK bauen
         run: gradle --no-daemon --stacktrace assembleRelease 2>&1 | tee build.log; test ${PIPESTATUS[0]} -eq 0

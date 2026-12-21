@@ -1,5 +1,4 @@
 import org.gradle.api.tasks.Copy
-import java.util.Properties
 
 plugins {
     id("com.android.application")
@@ -13,8 +12,8 @@ plugins {
 val sbQuelle: File = System.getenv("SB_QUELLE")?.let { File(it) }
     ?: rootProject.file("host").takeIf { File(it, "server.py").exists() }
     ?: rootProject.projectDir.parentFile
-// Bisheriger Signaturschlüssel ohne Kennwort im Quelltext: Angaben aus keystore/signatur.properties (nicht in der ZIP), falls keine Secrets gesetzt sind
-val sbSignatur = Properties().also { p -> rootProject.file("keystore/signatur.properties").takeIf { it.exists() }?.inputStream()?.use { p.load(it) } }
+// Signaturschlüssel nur aus der Umgebung (auf GitHub aus den Repository-Secrets). Im Repository liegt kein Schlüssel und kein Kennwort.
+val sbKeystore: String? = System.getenv("SB_KEYSTORE")?.takeIf { it.isNotBlank() && File(it).exists() }
 val sbVersion: String = Regex("""VERSION = "([0-9.]+)"""").find(File(sbQuelle, "server.py").readText())?.groupValues?.get(1) ?: "0.0.0"
 val sbCode: Int = sbVersion.split(".").map { it.toIntOrNull() ?: 0 }.let { (it.getOrElse(0) { 0 }) * 10000 + (it.getOrElse(1) { 0 }) * 100 + it.getOrElse(2) { 0 } }
 
@@ -30,22 +29,22 @@ android {
         ndk { abiFilters += listOf("arm64-v8a", "x86_64") }
     }
     signingConfigs {
-        // Signaturschlüssel (seit 1.5.2 nicht mehr im Quelltext): auf GitHub aus den Repository-Secrets (Umgebung SB_KEYSTORE, SB_KEYSTORE_PW, SB_KEY_ALIAS,
-        // SB_KEY_PW); fehlen sie, der bisherige Schlüssel aus keystore/ mit den Angaben aus keystore/signatur.properties (nicht in der ZIP).
-        // Ein fester Schlüssel ist nötig, damit jede neue APK die installierte App ohne Datenverlust aktualisiert.
-        create("sb") {
-            storeFile = file(System.getenv("SB_KEYSTORE") ?: "../keystore/servicebuch.jks")
-            storePassword = System.getenv("SB_KEYSTORE_PW") ?: sbSignatur.getProperty("storePassword", "")
-            keyAlias = System.getenv("SB_KEY_ALIAS") ?: sbSignatur.getProperty("keyAlias", "servicebuch")
-            keyPassword = System.getenv("SB_KEY_PW") ?: sbSignatur.getProperty("keyPassword", "")
+        // Fester Schlüssel, damit jede neue APK die installierte App ohne Datenverlust aktualisiert: nur aus der Umgebung
+        // (SB_KEYSTORE, SB_KEYSTORE_PW, SB_KEY_ALIAS, SB_KEY_PW; auf GitHub aus den Repository-Secrets). Fehlen sie (lokaler Bau, Pull Request
+        // aus einem Fork), wird mit dem Debug-Schlüssel des Rechners signiert – eine solche APK taugt nicht als Update der verteilten App.
+        if (sbKeystore != null) create("sb") {
+            storeFile = file(sbKeystore)
+            storePassword = System.getenv("SB_KEYSTORE_PW") ?: ""
+            keyAlias = System.getenv("SB_KEY_ALIAS") ?: ""
+            keyPassword = System.getenv("SB_KEY_PW") ?: ""
         }
     }
     buildTypes {
         release {
             isMinifyEnabled = false
-            signingConfig = signingConfigs.getByName("sb")
+            signingConfig = signingConfigs.findByName("sb") ?: signingConfigs.getByName("debug")
         }
-        debug { signingConfig = signingConfigs.getByName("sb") }
+        debug { signingConfigs.findByName("sb")?.let { signingConfig = it } }
     }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
     kotlinOptions { jvmTarget = "17" }

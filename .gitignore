@@ -6,3 +6,16 @@ local.properties
 __pycache__/
 *.pyc
 *.apk
+# Vertrauliches nie einchecken (Repository ist öffentlich; ci/pruefen.py prüft das zusätzlich)
+keystore/
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+signatur.properties
+.env
+.env.*
+GitHub-Secrets*.txt
+Fachwissen/

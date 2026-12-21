@@ -7,5 +7,7 @@ Gilt für jede Claude-Sitzung in diesem Repository, egal wer sie startet. Mensch
 - Welcher Stand des Hauptprogramms eingebaut wird, steht in `HOST_REF` (Branch oder Tag). Lokal: Pruefbuch-Host nach `host/` klonen oder `SB_QUELLE` setzen.
 - **Niemals auf `main` pushen oder zusammenführen**; jede Änderung in einem Branch (`feature/…`, `fix/…`) mit Pull Request nach `main`. Zusammenführen tut ein Mensch.
 - Vor dem Pull Request: `python ci/pruefen.py` und der Rauchtest `PYTHONPATH=host:host/lib:app/src/main/python python ci/smoke.py` grün; der Pull Request baut die APK auf GitHub (ohne Release).
-- Signaturschlüssel und Kennwörter nie in Code oder Commits; Secrets bleiben in den Repository-Einstellungen.
+- **Das Repository ist öffentlich.** Nie einchecken: Signaturschlüssel, Kennwörter, Tokens, `.env`, private Schlüssel, echte Kunden-/Anlagen-/Personendaten, Dateien aus „Fachwissen“ (auch nicht als Testdaten, auch nicht „nur kurz“). Testdaten nur erfunden. Secrets bleiben in den Repository-Einstellungen. Regeln: `MITARBEIT.md` › „Vertrauliches“.
+- Vor jedem Commit `git status`/`git diff --cached --stat` lesen: keine Datei aufnehmen, deren Herkunft unklar ist. `ci/pruefen.py` nie abschwächen, um einen Fund zu umgehen.
+- Findest du Vertrauliches (auch im Verlauf): nicht still löschen, sondern dem Auftraggeber melden (Fundstelle, Risiko, Vorschlag); einen offengelegten Schlüssel als verbraucht behandeln.
 - Änderungen an der App unter **Unveröffentlicht** in `AENDERUNGEN.md` eintragen.

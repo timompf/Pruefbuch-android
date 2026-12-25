@@ -3,6 +3,7 @@
 Neueste oben. Änderungen am Programm selbst stehen in `AENDERUNGEN.md` von Pruefbuch-Host.
 
 ## Unveröffentlicht
+- **Entsperren per Fingerabdruck oder Gesicht:** Die App legt das Geheimnis zum Öffnen der Gerätedaten im Android Keystore ab; es wird nur nach der Prüfung am Sensor frei und verfällt, wenn am Handy ein Fingerabdruck oder Gesicht hinzukommt. Nur Sensoren der Android-Klasse 3 – Fingerabdruck fast immer, Gesicht je nach Gerät. Wirkt zusammen mit dem gleichnamigen Stand von Pruefbuch-Host (`Biometrie.kt` neu, `MainActivity.kt`, `AndroidManifest.xml`, `app/build.gradle.kts`: `androidx.biometric`).
 - **Signaturschlüssel nicht mehr im Repository:** Ordner `keystore/` entfernt (der Schlüssel lag öffentlich und gilt als verbraucht). Die APK wird nur noch mit dem Schlüssel aus den Repository-Secrets signiert; fehlen sie, bricht der Release-Lauf ab (Pull Requests bauen zur Probe mit Debug-Schlüssel). **Einmalig: App auf jedem Handy nach dem Abgleich deinstallieren und die neue APK installieren** (`app/build.gradle.kts`, `.github/workflows/apk.yml`, `MITARBEIT.md`).
 - `ci/pruefen.py` prüft alle eingecheckten Dateien auf Schlüsseldateien, private Schlüssel, Tokens, Kennwörter und Dateien aus „Fachwissen“; `.gitignore` sperrt diese Dateiarten; strenge Regeln für Vertrauliches in `MITARBEIT.md` und `CLAUDE.md`.
 - Keine Verweise mehr auf Vorgängerprogramme in Kommentaren (`build.gradle.kts`, `BtTunnel.kt`).

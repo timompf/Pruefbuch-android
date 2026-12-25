@@ -70,6 +70,7 @@ dependencies {
     implementation("androidx.core:core-ktx:1.13.1")
     implementation("androidx.appcompat:appcompat:1.7.0")
     implementation("androidx.activity:activity-ktx:1.9.3")
+    implementation("androidx.biometric:biometric:1.1.0")      // Entsperren per Fingerabdruck oder Gesicht (Biometrie.kt)
 }
 
 // Hauptprogramm (sbQuelle): geraet.py, server.py, lib/*.py und web/ → build/sbPython

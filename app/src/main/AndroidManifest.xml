@@ -2,6 +2,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Entsperren per Fingerabdruck oder Gesicht: die Prüfung macht Android, die App bekommt keine biometrischen Daten -->
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
     <!-- Codes live scannen (Anlagenkennung, Zugangs-QR des Servers) und Fotos aufnehmen – das Kamerabild bleibt in der App -->
     <uses-permission android:name="android.permission.CAMERA" />
     <uses-feature android:name="android.hardware.camera" android:required="false" />

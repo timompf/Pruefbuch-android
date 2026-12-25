@@ -144,6 +144,8 @@ class MainActivity : AppCompatActivity() {
         if (rq == 81) web.evaluateJavascript("window.btBerErgebnis&&window.btBerErgebnis(${BtTunnel.berechtigt()})", null)   // Bluetooth („Geräte in der Nähe“)
     }
 
+    private fun bioMelden(x: org.json.JSONObject) { web.evaluateJavascript("window.bioErgebnis&&window.bioErgebnis($x)", null) }
+
     private fun meldung(text: String) { runOnUiThread { Toast.makeText(this, text, Toast.LENGTH_LONG).show() } }
 
     /** Von der Oberfläche aufrufbar (window.SBAndroid) */
@@ -203,6 +205,16 @@ class MainActivity : AppCompatActivity() {
                 if (android.os.Build.VERSION.SDK_INT >= 31 && !BtTunnel.berechtigt()) requestPermissions(arrayOf(android.Manifest.permission.BLUETOOTH_CONNECT), 81)
                 else web.evaluateJavascript("window.btBerErgebnis&&window.btBerErgebnis(${BtTunnel.berechtigt()})", null)
             }
+        }
+        /** Entsperren per Fingerabdruck oder Gesicht (25.12.2026, Biometrie.kt); Ergebnisse gehen an window.bioErgebnis({ok, …}). */
+        @JavascriptInterface fun bioStand(): String = Biometrie.stand(this@MainActivity)
+        @JavascriptInterface fun bioEinrichten(benutzer: String, geheimnis: String) { runOnUiThread { Biometrie.einrichten(this@MainActivity, benutzer, geheimnis, this@MainActivity::bioMelden) } }
+        @JavascriptInterface fun bioOeffnen() { runOnUiThread { Biometrie.oeffnen(this@MainActivity, this@MainActivity::bioMelden) } }
+        @JavascriptInterface fun bioAus() { Biometrie.aus(this@MainActivity) }
+        /** Android-Seite zum Hinterlegen von Fingerabdruck oder Gesicht öffnen. */
+        @JavascriptInterface fun bioEinstellungen() {
+            val ziele = listOfNotNull(if (android.os.Build.VERSION.SDK_INT >= 30) android.provider.Settings.ACTION_BIOMETRIC_ENROLL else null, android.provider.Settings.ACTION_SECURITY_SETTINGS)
+            runOnUiThread { for (z in ziele) try { startActivity(Intent(z)); break } catch (_: Exception) {} }
         }
         /** Bluetooth-Einstellungen von Android öffnen (PC koppeln). */
         @JavascriptInterface fun btEinstellungen() { runOnUiThread { try { startActivity(Intent(android.provider.Settings.ACTION_BLUETOOTH_SETTINGS)) } catch (_: Exception) {} } }

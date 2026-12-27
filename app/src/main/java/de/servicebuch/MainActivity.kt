@@ -218,7 +218,6 @@ class MainActivity : AppCompatActivity() {
             val ziele = listOfNotNull(if (android.os.Build.VERSION.SDK_INT >= 30) android.provider.Settings.ACTION_BIOMETRIC_ENROLL else null, android.provider.Settings.ACTION_SECURITY_SETTINGS)
             runOnUiThread { for (z in ziele) try { startActivity(Intent(z)); break } catch (_: Exception) {} }
         }
-        /** Bluetooth-Einstellungen von Android öffnen (PC koppeln). */
         /** Erinnerungen an Notdienste (27.12.2026): ganze Liste [{zeit, titel, text}], ersetzt die bisherige */
         @JavascriptInterface fun notdienstPlanen(json: String) = Erinnerungen.planen(applicationContext, json)
         @JavascriptInterface fun meldungenErlaubt(): Boolean = Erinnerungen.erlaubt(this@MainActivity)
@@ -232,6 +231,7 @@ class MainActivity : AppCompatActivity() {
                 } else try { startActivity(Intent(android.provider.Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(android.provider.Settings.EXTRA_APP_PACKAGE, packageName)) } catch (_: Exception) {}
             }
         }
+        /** Bluetooth-Einstellungen von Android öffnen (PC koppeln). */
         @JavascriptInterface fun btEinstellungen() { runOnUiThread { try { startActivity(Intent(android.provider.Settings.ACTION_BLUETOOTH_SETTINGS)) } catch (_: Exception) {} } }
     }
 }

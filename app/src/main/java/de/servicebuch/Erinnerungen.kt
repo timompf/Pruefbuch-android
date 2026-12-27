@@ -15,7 +15,7 @@ import org.json.JSONObject
 
 /** Erinnerungen an eigene Notdienste (27.12.2026): Das Programm übergibt nach jedem Abgleich die fertige Liste [{zeit (ms), titel, text}]; sie ersetzt die bisherige.
  *  Die App merkt sie sich und lässt sich von Android zur nächsten wecken – auch wenn sie geschlossen ist und nach einem Neustart des Handys.
- *  Ungenauer Wecker (setAndAllowWhileIdle): braucht keine Sonderberechtigung, die Meldung kommt im Lauf der nächsten Minuten. */
+ *  Ungenauer Wecker (setAndAllowWhileIdle): braucht keine Sonderberechtigung, die Meldung kann sich im Ruhezustand des Handys etwas verspäten. */
 object Erinnerungen {
     private const val KANAL = "notdienst"
     private const val ABLAGE = "erinnerungen"
@@ -28,7 +28,7 @@ object Erinnerungen {
     } catch (_: Exception) { emptyList() }
     private fun merken(c: Context, l: List<JSONObject>) { ablage(c).edit().putString("liste", JSONArray(l).toString()).apply() }
 
-    fun planen(c: Context, json: String) {
+    @Synchronized fun planen(c: Context, json: String) {
         val neu = try {
             val a = JSONArray(json)
             (0 until minOf(a.length(), 100)).map { a.getJSONObject(it) }.map { JSONObject().put("zeit", it.getLong("zeit")).put("titel", it.optString("titel").take(80)).put("text", it.optString("text").take(200)) }

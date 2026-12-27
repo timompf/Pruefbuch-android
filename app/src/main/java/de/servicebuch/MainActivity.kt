@@ -141,9 +141,11 @@ class MainActivity : AppCompatActivity() {
             if (a != null) { if (ok) a.grant(arrayOf(PermissionRequest.RESOURCE_VIDEO_CAPTURE)) else a.deny() }
         }
         if (rq == 83) { val p = auswahlWartet; auswahlWartet = null; if (p != null) auswahlStarten(p) else { chooser?.onReceiveValue(null); chooser = null } }
+        if (rq == 84) meldungenMelden()
         if (rq == 81) web.evaluateJavascript("window.btBerErgebnis&&window.btBerErgebnis(${BtTunnel.berechtigt()})", null)   // Bluetooth („Geräte in der Nähe“)
     }
 
+    private fun meldungenMelden() { web.evaluateJavascript("window.meldungenErgebnis&&window.meldungenErgebnis(${Erinnerungen.erlaubt(this)})", null) }
     private fun bioMelden(x: org.json.JSONObject) { web.evaluateJavascript("window.bioErgebnis&&window.bioErgebnis($x)", null) }
 
     private fun meldung(text: String) { runOnUiThread { Toast.makeText(this, text, Toast.LENGTH_LONG).show() } }
@@ -217,6 +219,19 @@ class MainActivity : AppCompatActivity() {
             runOnUiThread { for (z in ziele) try { startActivity(Intent(z)); break } catch (_: Exception) {} }
         }
         /** Bluetooth-Einstellungen von Android öffnen (PC koppeln). */
+        /** Erinnerungen an Notdienste (27.12.2026): ganze Liste [{zeit, titel, text}], ersetzt die bisherige */
+        @JavascriptInterface fun notdienstPlanen(json: String) = Erinnerungen.planen(applicationContext, json)
+        @JavascriptInterface fun meldungenErlaubt(): Boolean = Erinnerungen.erlaubt(this@MainActivity)
+        /** Antwort an window.meldungenErgebnis(bool); hat der Benutzer Meldungen abgeschaltet, öffnen sich die Einstellungen des Handys */
+        @JavascriptInterface fun meldungenErlauben() {
+            runOnUiThread {
+                val gefragt = getPreferences(MODE_PRIVATE).getBoolean("meldungen_gefragt", false)
+                if (Erinnerungen.erlaubt(this@MainActivity)) meldungenMelden()
+                else if (android.os.Build.VERSION.SDK_INT >= 33 && !Erinnerungen.berechtigt(this@MainActivity) && (!gefragt || shouldShowRequestPermissionRationale(android.Manifest.permission.POST_NOTIFICATIONS))) {
+                    getPreferences(MODE_PRIVATE).edit().putBoolean("meldungen_gefragt", true).apply(); requestPermissions(arrayOf(android.Manifest.permission.POST_NOTIFICATIONS), 84)
+                } else try { startActivity(Intent(android.provider.Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(android.provider.Settings.EXTRA_APP_PACKAGE, packageName)) } catch (_: Exception) {}
+            }
+        }
         @JavascriptInterface fun btEinstellungen() { runOnUiThread { try { startActivity(Intent(android.provider.Settings.ACTION_BLUETOOTH_SETTINGS)) } catch (_: Exception) {} } }
     }
 }

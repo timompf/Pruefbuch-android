@@ -45,6 +45,16 @@ jobs:
       - name: Version lesen
         id: v
         run: echo "ver=$(grep -oP '^VERSION = "\K[^"]+' host/server.py)" >> "$GITHUB_OUTPUT"
+      - name: Freigegebene Version nicht überschreiben
+        # Ist die Version in Pruefbuch-Host schon für Updates freigegeben (update.json am Release), ist die Prüfsumme dieser APK unterschrieben: Eine neu gebaute würde kein Gerät mehr annehmen.
+        id: frei
+        if: github.event_name != 'pull_request'
+        env: { GH_TOKEN: "${{ secrets.HOST_TOKEN }}", V: "v${{ steps.v.outputs.ver }}" }
+        run: |
+          gh api --paginate "repos/${{ github.repository_owner }}/Pruefbuch-Host/releases?per_page=100" --jq '.[] | select(any(.assets[]; .name == "update.json")) | .tag_name' > "$RUNNER_TEMP/freigegeben"
+          fest=nein
+          if grep -qxF "$V" "$RUNNER_TEMP/freigegeben"; then fest=ja; echo "::notice::$V ist freigegeben: Die APK wird nur gebaut und geprüft, das Release bleibt unverändert."; fi
+          echo "fest=$fest" >> "$GITHUB_OUTPUT"
       - name: Prüfungen und Rauchtest mit Python 3.11 (wie in der App)
         run: |
           python -m pip install --quiet cryptography
@@ -70,7 +80,7 @@ jobs:
       - name: APK bauen
         run: gradle --no-daemon --stacktrace assembleRelease 2>&1 | tee build.log; test ${PIPESTATUS[0]} -eq 0
       - name: APK bereitstellen (Release)
-        if: github.event_name != 'pull_request'
+        if: github.event_name != 'pull_request' && steps.frei.outputs.fest == 'nein'
         env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}" }
         run: |
           cp app/build/outputs/apk/release/app-release.apk "BMA-Servicebuch-${{ steps.v.outputs.ver }}.apk"

@@ -18,11 +18,15 @@ object PythonHost {
     fun port(ctx: Context): Int = synchronized(lock) {
         if (port == 0) {
             init(ctx)
-            val dir = File(ctx.applicationContext.filesDir, "data").absolutePath
-            port = Python.getInstance().getModule("android_main").callAttr("start", dir).toInt()
+            port = Python.getInstance().getModule("android_main").callAttr("start", ordner(ctx)).toInt()
         }
         port
     }
+
+    private fun ordner(ctx: Context) = File(ctx.applicationContext.filesDir, "data").absolutePath
+    /** Geladene neue Version, frisch geprüft: Pfad der APK oder "" (siehe Aktualisierung.kt) */
+    fun apkBereit(ctx: Context, version: String, still: Boolean): String { init(ctx); return Python.getInstance().getModule("android_main").callAttr("apk_bereit", ordner(ctx), version, still).toString() }
+    fun apkAbgebrochen(ctx: Context, text: String) { init(ctx); Python.getInstance().getModule("android_main").callAttr("apk_abgebrochen", ordner(ctx), text) }
 
     /** Zugangswert für die Oberfläche (seit 1.5.2): nur wer ihn kennt, erreicht /api/ und /geraet/ des Dienstes – andere Apps auf dem Handy nicht. */
     fun token(ctx: Context): String = synchronized(lock) {

@@ -99,6 +99,11 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
+    override fun onStart() { super.onStart(); Aktualisierung.vorn(this) }
+    override fun onStop() { Aktualisierung.hinten(this); super.onStop() }
+    /** Ergebnis an die Oberfläche; leer = nichts installiert, auch kein Fehler */
+    fun updateMelden(text: String) { runOnUiThread { web.evaluateJavascript("window.updateErgebnis&&window.updateErgebnis(${org.json.JSONObject.quote(text)})", null) } }
+
     private fun kameraErlaubt() = checkSelfPermission(android.Manifest.permission.CAMERA) == android.content.pm.PackageManager.PERMISSION_GRANTED
 
     /** Dateiauswahl der Seite: mit „capture“ und Kamera-Berechtigung die Kamera, sonst die normale Auswahl. */
@@ -130,7 +135,8 @@ class MainActivity : AppCompatActivity() {
             val erg: Array<Uri>? = if (f != null) { if (rs == Activity.RESULT_OK) { fotoUri = null; arrayOf(f) } else { fotoWeg(); null } }
                                    else WebChromeClient.FileChooserParams.parseResult(rs, d)
             chooser?.onReceiveValue(erg); chooser = null
-        } else super.onActivityResult(rq, rs, d)
+        } else if (rq == 85) updateMelden("")       // zurück aus „Unbekannte Apps installieren“
+        else super.onActivityResult(rq, rs, d)
     }
 
     override fun onRequestPermissionsResult(rq: Int, perms: Array<out String>, res: IntArray) {
@@ -231,6 +237,15 @@ class MainActivity : AppCompatActivity() {
                 } else try { startActivity(Intent(android.provider.Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(android.provider.Settings.EXTRA_APP_PACKAGE, packageName)) } catch (_: Exception) {}
             }
         }
+        /** Neue Version der App (29.12.2026, Aktualisierung.kt); Ergebnisse gehen an window.updateErgebnis(text) */
+        @JavascriptInterface fun updateStand(): String = Aktualisierung.stand(this@MainActivity)
+        @JavascriptInterface fun updateErlauben() {
+            runOnUiThread {
+                @Suppress("DEPRECATION")
+                try { startActivityForResult(Intent(android.provider.Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES, Uri.parse("package:$packageName")), 85) } catch (_: Exception) { meldung("Bitte in den Einstellungen des Handys „Unbekannte Apps installieren“ für das Servicebuch erlauben.") }
+            }
+        }
+        @JavascriptInterface fun updateInstallieren() { thread { Aktualisierung.installieren(applicationContext, false) } }
         /** Bluetooth-Einstellungen von Android öffnen (PC koppeln). */
         @JavascriptInterface fun btEinstellungen() { runOnUiThread { try { startActivity(Intent(android.provider.Settings.ACTION_BLUETOOTH_SETTINGS)) } catch (_: Exception) {} } }
     }

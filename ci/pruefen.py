@@ -13,6 +13,9 @@ ok(open(os.path.join(B, "HOST_REF"), encoding="utf-8").read().strip() != "", "HO
 ok(not re.search(r'keystore/|signatur\.properties|storePassword\s*=\s*sb', g), "build.gradle.kts greift auf keinen Schlüssel im Repository zurück")
 ok(re.search(r'exit 1', w[w.find("name: Signaturschlüssel"):w.find("name: APK bauen")]) is not None, "ohne Signatur-Secrets kein Release (Lauf bricht ab)")
 
+m = open(os.path.join(B, "app", "src", "main", "AndroidManifest.xml"), encoding="utf-8").read()
+ok(re.search(r'android:name="\.UpdateEmpfaenger" android:exported="false"', m) is not None, "Installation neuer Versionen ist von anderen Apps nicht erreichbar")
+
 # Vertrauliches: verbotene Dateiarten und Inhalte in allen eingecheckten Dateien
 VERBOTEN = re.compile(r'(^|/)(keystore/|Fachwissen/|signatur\.properties$|\.env(\..*)?$|GitHub-Secrets[^/]*$)|\.(jks|keystore|p12|pfx|pem|key|p8)$', re.I)
 INHALT = [

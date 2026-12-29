@@ -23,4 +23,13 @@ c, s = hol("/geraet/status"); st = json.loads(s); ok(c == 200 and st["geraet"] a
 c, s = hol("/api/status"); ok(c == 200 and json.loads(s)["geraet"], "eigene Datenbank und Schnittstellen laufen ohne Server")
 c, s = hol("/geraet/koppeln", {"adresse": "http://127.0.0.1:1", "code": "ABCD2345"}); ok(c == 502, "Koppeln ohne erreichbaren Server: verständlicher Fehler")
 c, s = hol("/api/einrichten", {"login": "lokal", "name": "Lena Lokal", "passwort": "lokal12345"}); ok(c == 200 and json.loads(s)["token"], "ohne Server einrichten und anmelden")
+try:
+    import geraetupdate
+except ImportError:
+    geraetupdate = None
+if geraetupdate:      # Updates der App (Hauptprogramm ab 1.31)
+    t = json.loads(s)["token"]
+    r = urllib.request.Request(B + "/api/geraet/update", headers={"X-SB-Lokal": LK, "Authorization": "Bearer " + t})
+    u = json.loads(urllib.request.urlopen(r, timeout=20).read()); ok(u["art"] == "apk" and u["lage"] == "aktuell", "Updates der App eingeschaltet")
+    ok(android_main.apk_bereit(geraetupdate.EIN["ordner"], "1.0.0", True) == "", "ohne geladene Version nichts zu installieren")
 sys.exit(1 if fehler else 0)

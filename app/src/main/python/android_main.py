@@ -14,6 +14,7 @@ def start(daten_ordner):
         return _port
     import geraet
     os.makedirs(daten_ordner, exist_ok=True)
+    _updates(daten_ordner)
     web = os.path.join(os.path.dirname(os.path.abspath(geraet.__file__)), "web")
     for _ in range(20):          # nach einem Neustart der App kann der Port noch kurz belegt sein
         try:
@@ -30,6 +31,31 @@ def start(daten_ordner):
         except OSError:
             time.sleep(0.1)
     return _port
+
+
+def _updates(daten_ordner):
+    """Updates dieser App einschalten (lib/geraetupdate.py) und das Ergebnis der letzten Installation feststellen. Ein Fehler hier hält den Start nicht auf."""
+    try:
+        import geraetupdate as G
+        import server
+        if "apk" in G.DATEI:
+            G.EIN.update(art="apk", ordner=daten_ordner, huelle=1)
+            G.beim_start(daten_ordner, server.VERSION)
+    except ImportError:              # älteres Hauptprogramm
+        pass
+    except Exception as e:
+        print("Updates:", e)
+
+
+def apk_bereit(daten_ordner, version, still):
+    import geraetupdate as G
+    G.EIN.update(art="apk", ordner=daten_ordner, huelle=1)       # auch ohne laufenden Dienst (Wecker)
+    return G.apk_bereit(daten_ordner, version, bool(still))
+
+
+def apk_abgebrochen(daten_ordner, text):
+    import geraetupdate as G
+    G.apk_abgebrochen(daten_ordner, str(text))
 
 
 def lokal_token():

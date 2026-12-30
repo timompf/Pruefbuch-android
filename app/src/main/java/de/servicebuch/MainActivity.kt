@@ -102,7 +102,7 @@ class MainActivity : AppCompatActivity() {
 
     override fun onStart() { super.onStart(); Aktualisierung.vorn(this); Hintergrund.streichen(this) }
     override fun onStop() { Aktualisierung.hinten(this); if (!isFinishing) Hintergrund.hinten(this); super.onStop() }
-    /** Geschlossen (zurück bis zum Ende, aus der Übersicht gewischt): kein Abgleich mehr. Beendet nur Android die Oberfläche, gilt die App weiter als geöffnet. */
+    /** Geschlossen (aus der Übersicht gewischt, bis Android 11 auch „Zurück“ auf der ersten Seite): kein Abgleich mehr. Beendet nur Android die Oberfläche, gilt die App weiter als geöffnet. */
     override fun onDestroy() { if (isFinishing) Hintergrund.geschlossen(this); super.onDestroy() }
     /** Ergebnis an die Oberfläche; leer = nichts installiert, auch kein Fehler */
     fun updateMelden(text: String) { runOnUiThread { web.evaluateJavascript("window.updateErgebnis&&window.updateErgebnis(${org.json.JSONObject.quote(text)})", null) } }

@@ -41,6 +41,7 @@ class MainActivity : AppCompatActivity() {
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(b: Bundle?) {
         super.onCreate(b)
+        Hintergrund.geoeffnet(this)
         // Kundendaten nicht in Bildschirmfotos, Bildschirmaufnahmen und der Übersicht der zuletzt genutzten Apps (seit 1.5.2)
         window.setFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE, android.view.WindowManager.LayoutParams.FLAG_SECURE)
         web = WebView(this)
@@ -99,8 +100,10 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    override fun onStart() { super.onStart(); Aktualisierung.vorn(this) }
-    override fun onStop() { Aktualisierung.hinten(this); super.onStop() }
+    override fun onStart() { super.onStart(); Aktualisierung.vorn(this); Hintergrund.streichen(this) }
+    override fun onStop() { Aktualisierung.hinten(this); if (!isFinishing) Hintergrund.hinten(this); super.onStop() }
+    /** Geschlossen (zurück bis zum Ende, aus der Übersicht gewischt): kein Abgleich mehr. Beendet nur Android die Oberfläche, gilt die App weiter als geöffnet. */
+    override fun onDestroy() { if (isFinishing) Hintergrund.geschlossen(this); super.onDestroy() }
     /** Ergebnis an die Oberfläche; leer = nichts installiert, auch kein Fehler */
     fun updateMelden(text: String) { runOnUiThread { web.evaluateJavascript("window.updateErgebnis&&window.updateErgebnis(${org.json.JSONObject.quote(text)})", null) } }
 
@@ -246,6 +249,11 @@ class MainActivity : AppCompatActivity() {
             }
         }
         @JavascriptInterface fun updateInstallieren() { thread { Aktualisierung.installieren(applicationContext, false) } }
+        /** Abgleich im Hintergrund (30.12.2026, Hintergrund.kt): {gesperrt}; Seite dieser App in den Einstellungen des Handys (Akku) */
+        @JavascriptInterface fun hintergrundStand(): String = Hintergrund.stand(this@MainActivity)
+        @JavascriptInterface fun hintergrundEinstellungen() {
+            runOnUiThread { try { startActivity(Intent(android.provider.Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:$packageName"))) } catch (_: Exception) {} }
+        }
         /** Bluetooth-Einstellungen von Android öffnen (PC koppeln). */
         @JavascriptInterface fun btEinstellungen() { runOnUiThread { try { startActivity(Intent(android.provider.Settings.ACTION_BLUETOOTH_SETTINGS)) } catch (_: Exception) {} } }
     }

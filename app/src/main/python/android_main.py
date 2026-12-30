@@ -24,6 +24,9 @@ def start(daten_ordner):
             time.sleep(0.25)
     if not _port:
         return 0
+    k = _abgleich()
+    if k:
+        k.HINTERGRUND["moeglich"] = True
     for _ in range(100):         # bis der Dienst antwortet
         try:
             socket.create_connection(("127.0.0.1", _port), timeout=0.2).close()
@@ -31,6 +34,31 @@ def start(daten_ordner):
         except OSError:
             time.sleep(0.1)
     return _port
+
+
+def _abgleich():
+    """Abgleich mit dem Server (kopplung.py), wenn er im Hintergrund laufen kann; None beim älteren Hauptprogramm."""
+    import kopplung
+    return kopplung if hasattr(kopplung, "hintergrund_lauf") else None
+
+
+def hintergrund():
+    """Ein Abgleich im Hintergrund → Ergebnis; "aus" = die App streicht die Aufgabe bis zum nächsten Verlassen."""
+    k = _abgleich() if _port else None
+    return k.hintergrund_lauf() if k else "aus"
+
+
+def hintergrund_stopp():
+    k = _abgleich() if _port else None
+    if k:
+        k.hintergrund_stopp()
+
+
+def app_stand(offen):
+    """Die Oberfläche wurde geöffnet bzw. geschlossen. Geschlossen: kein Abgleich mehr, Daten verschließen."""
+    k = _abgleich() if _port else None
+    if k:
+        (k.app_offen if offen else k.app_zu)()
 
 
 def _updates(daten_ordner):

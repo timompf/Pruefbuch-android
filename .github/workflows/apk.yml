@@ -23,8 +23,8 @@ jobs:
     steps:
       # Die Repositorys nutzen das SHA-256-Objektformat; actions/checkout kann es nicht → selbst klonen
       - name: Quelltext holen
-        env: { GH_TOKEN: "${{ github.token }}" }
-        run: git clone --depth 1 --branch "${{ github.head_ref || github.ref_name || 'main' }}" "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" .
+        env: { GH_TOKEN: "${{ github.token }}", ZWEIG: "${{ github.head_ref || github.ref_name || 'main' }}" }
+        run: git clone --depth 1 --branch "$ZWEIG" "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" .
       - name: Hauptprogramm holen (Pruefbuch-Host)
         env:
           HOST_TOKEN: ${{ secrets.HOST_TOKEN }}
@@ -34,13 +34,13 @@ jobs:
           if [ -z "$HOST_TOKEN" ]; then echo "::error::Secret HOST_TOKEN fehlt (Lesezugriff auf Pruefbuch-Host)."; exit 1; fi
           git clone --depth 1 --branch "$ref" "https://x-access-token:${HOST_TOKEN}@github.com/${{ github.repository_owner }}/Pruefbuch-Host.git" host
           echo "Hauptprogramm: $ref ($(git -C host rev-parse --short HEAD))"
-      - uses: actions/setup-java@v5
+      - uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961  # v5.7.0
         with: { distribution: temurin, java-version: "17" }
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1  # v6.3.0
         with: { python-version: "3.11" }
       - name: SDK-Lizenzen
         run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null || true
-      - uses: gradle/actions/setup-gradle@v4
+      - uses: gradle/actions/setup-gradle@ed408507eac070d1f99cc633dbcf757c94c7933a  # v4.4.3
         with: { gradle-version: "8.14.3" }
       - name: Version lesen
         id: v

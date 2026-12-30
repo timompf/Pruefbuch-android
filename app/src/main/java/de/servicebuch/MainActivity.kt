@@ -36,11 +36,14 @@ class MainActivity : AppCompatActivity() {
     private var kameraAnfrage: PermissionRequest? = null           // Kamerabild für den Live-Scan (wartet auf die Berechtigung)
     private var auswahlWartet: WebChromeClient.FileChooserParams? = null   // Foto-Aufnahme wartet auf die Berechtigung „Kamera“
     private var basis = "http://127.0.0.1/"
+    /** Nur die Oberfläche des eigenen Gerätedienstes (gleicher Anschluss) wird im Fenster der App geladen – kein anderer Dienst auf diesem Handy. */
+    private fun eigeneSeite(u: Uri) = basis != "http://127.0.0.1/" && u.toString().startsWith(basis)
     private var druckView: WebView? = null                         // Referenz halten, bis der Druckauftrag erstellt ist
 
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(b: Bundle?) {
         super.onCreate(b)
+        Hintergrund.geoeffnet(this)
         // Kundendaten nicht in Bildschirmfotos, Bildschirmaufnahmen und der Übersicht der zuletzt genutzten Apps (seit 1.5.2)
         window.setFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE, android.view.WindowManager.LayoutParams.FLAG_SECURE)
         web = WebView(this)
@@ -63,7 +66,7 @@ class MainActivity : AppCompatActivity() {
         web.addJavascriptInterface(Bruecke(), "SBAndroid")   // nur für die lokale Seite (Navigation ist beschränkt)
         web.webViewClient = object : WebViewClient() {
             override fun shouldOverrideUrlLoading(v: WebView, r: WebResourceRequest): Boolean {
-                if (r.url.host == "127.0.0.1") return false
+                if (eigeneSeite(r.url)) return false
                 // Telefonnummern, Mail-Adressen und Kartenverweise (Knopf „Karte“ an der Anschrift, geo:) öffnen die passende App;
                 // andere fremde Adressen werden nicht geladen. Ohne passende App geschieht nichts.
                 if (r.url.scheme == "tel" || r.url.scheme == "mailto" || r.url.scheme == "geo") try { startActivity(Intent(Intent.ACTION_VIEW, r.url)) } catch (_: Exception) {}
@@ -99,8 +102,10 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    override fun onStart() { super.onStart(); Aktualisierung.vorn(this) }
-    override fun onStop() { Aktualisierung.hinten(this); super.onStop() }
+    override fun onStart() { super.onStart(); Aktualisierung.vorn(this); Hintergrund.streichen(this) }
+    override fun onStop() { Aktualisierung.hinten(this); if (!isFinishing) Hintergrund.hinten(this); super.onStop() }
+    /** Geschlossen (aus der Übersicht gewischt, bis Android 11 auch „Zurück“ auf der ersten Seite): kein Abgleich mehr. Beendet nur Android die Oberfläche, gilt die App weiter als geöffnet. */
+    override fun onDestroy() { if (isFinishing) Hintergrund.geschlossen(this); super.onDestroy() }
     /** Ergebnis an die Oberfläche; leer = nichts installiert, auch kein Fehler */
     fun updateMelden(text: String) { runOnUiThread { web.evaluateJavascript("window.updateErgebnis&&window.updateErgebnis(${org.json.JSONObject.quote(text)})", null) } }
 
@@ -246,6 +251,11 @@ class MainActivity : AppCompatActivity() {
             }
         }
         @JavascriptInterface fun updateInstallieren() { thread { Aktualisierung.installieren(applicationContext, false) } }
+        /** Abgleich im Hintergrund (30.12.2026, Hintergrund.kt): {gesperrt}; Seite dieser App in den Einstellungen des Handys (Akku) */
+        @JavascriptInterface fun hintergrundStand(): String = Hintergrund.stand(this@MainActivity)
+        @JavascriptInterface fun hintergrundEinstellungen() {
+            runOnUiThread { try { startActivity(Intent(android.provider.Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:$packageName"))) } catch (_: Exception) {} }
+        }
         /** Bluetooth-Einstellungen von Android öffnen (PC koppeln). */
         @JavascriptInterface fun btEinstellungen() { runOnUiThread { try { startActivity(Intent(android.provider.Settings.ACTION_BLUETOOTH_SETTINGS)) } catch (_: Exception) {} } }
     }

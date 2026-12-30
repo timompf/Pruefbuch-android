@@ -1,0 +1,10 @@
+# Fremde Aktionen stehen mit Prüfsumme im Bauablauf (ci/pruefen.py). Dependabot schlägt neue Stände als Pull Request vor;
+# zusammenführen tut ein Mensch.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "Bauablauf"

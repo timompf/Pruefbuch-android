@@ -4,6 +4,7 @@ Die Regeln stehen ausführlich in `MITARBEIT.md` von **Pruefbuch-Host** und gelt
 
 Besonderheiten:
 - Hier liegt nur die App-Hülle; Programmänderungen gehören nach Pruefbuch-Host.
+- Fremde GitHub-Aktionen im Bauablauf nur mit Prüfsumme: `uses: besitzer/name@<volle Kennung, 40 Zeichen>  # v1.2.3` (Regel und Befehl dazu in `MITARBEIT.md` von Pruefbuch-Host). Neue Stände schlägt Dependabot vor.
 - `HOST_REF` bestimmt, welcher Stand des Hauptprogramms in die APK kommt (Standard `main`). Nach einem Release in Pruefbuch-Host wird die App automatisch gebaut, wenn dort `ANDROID_DISPATCH_TOKEN` gesetzt ist; sonst Actions › „Android-APK bauen“ › „Run workflow“.
 - Secrets (Settings › Secrets and variables › Actions): `HOST_TOKEN` (fein abgestufter Token mit Lesezugriff „Contents“ auf Pruefbuch-Host), `SB_KEYSTORE_B64`, `SB_KEYSTORE_PW`, `SB_KEY_ALIAS`, `SB_KEY_PW` (siehe unten „Signaturschlüssel“). Ohne diese vier Secrets bricht der Release-Lauf ab; Pull Requests bauen dann nur zur Probe mit einem Debug-Schlüssel.
 

@@ -12,6 +12,14 @@ ok("SB_KEYSTORE_B64" in w and "secrets." in w, "Lauf auf GitHub nimmt den Schlü
 ok(open(os.path.join(B, "HOST_REF"), encoding="utf-8").read().strip() != "", "HOST_REF nennt den Stand des Hauptprogramms")
 ok(not re.search(r'keystore/|signatur\.properties|storePassword\s*=\s*sb', g), "build.gradle.kts greift auf keinen Schlüssel im Repository zurück")
 ok(re.search(r'exit 1', w[w.find("name: Signaturschlüssel"):w.find("name: APK bauen")]) is not None, "ohne Signatur-Secrets kein Release (Lauf bricht ab)")
+# Fremde Bausteine des Laufs stehen mit Prüfsumme da (30.12.2026): volle Kennung des Standes (40 Zeichen), Version als Kommentar dahinter
+for z in w.split("\n"):
+    u = re.match(r'^\s*(?:-\s*)?uses:\s*(\S+)(.*)$', z)
+    if u and not u.group(1).startswith("./"):
+        ok(re.fullmatch(r'[\w.-]+/[\w./-]+@[0-9a-f]{40}', u.group(1)) is not None and re.search(r'#\s*v\d+(\.\d+){0,2}\b', u.group(2)) is not None,
+           "GitHub-Aktion mit voller Kennung und Version als Kommentar: " + u.group(1).split("@")[0])
+dp = os.path.join(B, ".github", "dependabot.yml")
+ok(os.path.isfile(dp) and "github-actions" in open(dp, encoding="utf-8").read(), "Dependabot schlägt neue Stände der Aktionen vor")
 
 m = open(os.path.join(B, "app", "src", "main", "AndroidManifest.xml"), encoding="utf-8").read()
 ok(re.search(r'android:name="\.UpdateEmpfaenger" android:exported="false"', m) is not None, "Installation neuer Versionen ist von anderen Apps nicht erreichbar")

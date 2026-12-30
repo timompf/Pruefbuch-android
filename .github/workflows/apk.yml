@@ -23,8 +23,8 @@ jobs:
     steps:
       # Die Repositorys nutzen das SHA-256-Objektformat; actions/checkout kann es nicht → selbst klonen
       - name: Quelltext holen
-        env: { GH_TOKEN: "${{ github.token }}" }
-        run: git clone --depth 1 --branch "${{ github.head_ref || github.ref_name || 'main' }}" "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" .
+        env: { GH_TOKEN: "${{ github.token }}", ZWEIG: "${{ github.head_ref || github.ref_name || 'main' }}" }
+        run: git clone --depth 1 --branch "$ZWEIG" "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" .
       - name: Hauptprogramm holen (Pruefbuch-Host)
         env:
           HOST_TOKEN: ${{ secrets.HOST_TOKEN }}

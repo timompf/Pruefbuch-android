@@ -36,6 +36,8 @@ class MainActivity : AppCompatActivity() {
     private var kameraAnfrage: PermissionRequest? = null           // Kamerabild für den Live-Scan (wartet auf die Berechtigung)
     private var auswahlWartet: WebChromeClient.FileChooserParams? = null   // Foto-Aufnahme wartet auf die Berechtigung „Kamera“
     private var basis = "http://127.0.0.1/"
+    /** Nur die Oberfläche des eigenen Gerätedienstes (gleicher Anschluss) wird im Fenster der App geladen – kein anderer Dienst auf diesem Handy. */
+    private fun eigeneSeite(u: Uri) = basis != "http://127.0.0.1/" && u.toString().startsWith(basis)
     private var druckView: WebView? = null                         // Referenz halten, bis der Druckauftrag erstellt ist
 
     @SuppressLint("SetJavaScriptEnabled")
@@ -63,7 +65,7 @@ class MainActivity : AppCompatActivity() {
         web.addJavascriptInterface(Bruecke(), "SBAndroid")   // nur für die lokale Seite (Navigation ist beschränkt)
         web.webViewClient = object : WebViewClient() {
             override fun shouldOverrideUrlLoading(v: WebView, r: WebResourceRequest): Boolean {
-                if (r.url.host == "127.0.0.1") return false
+                if (eigeneSeite(r.url)) return false
                 // Telefonnummern, Mail-Adressen und Kartenverweise (Knopf „Karte“ an der Anschrift, geo:) öffnen die passende App;
                 // andere fremde Adressen werden nicht geladen. Ohne passende App geschieht nichts.
                 if (r.url.scheme == "tel" || r.url.scheme == "mailto" || r.url.scheme == "geo") try { startActivity(Intent(Intent.ACTION_VIEW, r.url)) } catch (_: Exception) {}

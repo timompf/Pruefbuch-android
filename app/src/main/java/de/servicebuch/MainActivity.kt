@@ -5,6 +5,7 @@ import android.app.Activity
 import android.content.ContentValues
 import android.content.Context
 import android.content.Intent
+import android.graphics.Rect
 import android.net.Uri
 import android.os.Bundle
 import android.os.Environment
@@ -31,6 +32,8 @@ import kotlin.concurrent.thread
 /** Zeigt die unveränderte Oberfläche (web/index.html) vom Geräte-Dienst auf diesem Gerät. Navigation ist auf 127.0.0.1 beschränkt. */
 class MainActivity : AppCompatActivity() {
     private lateinit var web: WebView
+    private lateinit var rahmen: FrameLayout
+    private var randAn = false                                     // Seitenmenü per Wischen vom linken Rand (randSetzen)
     private var chooser: ValueCallback<Array<Uri>>? = null
     private var fotoUri: Uri? = null                               // Ziel der Kameraaufnahme (Foto direkt aus der App)
     private var kameraAnfrage: PermissionRequest? = null           // Kamerabild für den Live-Scan (wartet auf die Berechtigung)
@@ -47,12 +50,13 @@ class MainActivity : AppCompatActivity() {
         // Kundendaten nicht in Bildschirmfotos, Bildschirmaufnahmen und der Übersicht der zuletzt genutzten Apps (seit 1.5.2)
         window.setFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE, android.view.WindowManager.LayoutParams.FLAG_SECURE)
         web = WebView(this)
-        val rahmen = FrameLayout(this); rahmen.addView(web, FrameLayout.LayoutParams(-1, -1)); setContentView(rahmen)
+        rahmen = FrameLayout(this); rahmen.addView(web, FrameLayout.LayoutParams(-1, -1)); setContentView(rahmen)
         // targetSdk 35+: Darstellung bis unter Status-/Navigationsleiste (edge-to-edge) → Inhalt um die Systemleisten einrücken
         ViewCompat.setOnApplyWindowInsetsListener(rahmen) { v, ins ->
             val i = ins.getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout() or WindowInsetsCompat.Type.ime())
             v.setPadding(i.left, i.top, i.right, i.bottom); WindowInsetsCompat.CONSUMED
         }
+        rahmen.addOnLayoutChangeListener { _, _, _, _, _, _, _, _, _ -> randSetzen() }
         onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
             override fun handleOnBackPressed() {
                 if (web.canGoBack()) web.goBack() else { isEnabled = false; onBackPressedDispatcher.onBackPressed(); isEnabled = true }
@@ -161,6 +165,15 @@ class MainActivity : AppCompatActivity() {
 
     private fun meldung(text: String) { runOnUiThread { Toast.makeText(this, text, Toast.LENGTH_LONG).show() } }
 
+    /** Linken Rand für das Seitenmenü freihalten: Dort gilt Androids „Zurück“-Geste nicht. Android erlaubt je Rand höchstens 200 dp Höhe –
+     *  der Streifen liegt im Daumenbereich; darüber, darunter und am rechten Rand bleibt „Zurück“. Vor Android 10 ohne Wirkung und unnötig. */
+    private fun randSetzen() {
+        if (rahmen.height == 0) return
+        val dp = resources.displayMetrics.density; val hoehe = (200 * dp).toInt().coerceAtMost(rahmen.height)
+        val oben = (rahmen.height * 0.6f - hoehe / 2f).toInt().coerceIn(0, rahmen.height - hoehe)
+        ViewCompat.setSystemGestureExclusionRects(rahmen, if (randAn) listOf(Rect(0, oben, rahmen.paddingLeft + (48 * dp).toInt(), oben + hoehe)) else emptyList())
+    }
+
     /** Von der Oberfläche aufrufbar (window.SBAndroid) */
     inner class Bruecke {
         /** Protokoll drucken bzw. als PDF speichern (Android-Druckdialog); ersetzt window.print, das die WebView nicht kann. */
@@ -208,6 +221,9 @@ class MainActivity : AppCompatActivity() {
 
         /** Version der App (Einstellungen › Über) */
         @JavascriptInterface fun version(): String = try { packageManager.getPackageInfo(packageName, 0).versionName ?: "" } catch (e: Exception) { "" }
+
+        /** Seitenmenü da und geschlossen (wischen.js › randMelden): linken Rand dafür freihalten */
+        @JavascriptInterface fun randWischen(an: Boolean) { runOnUiThread { randAn = an; randSetzen() } }
 
         /** Seit 1.5.1: Bluetooth – in Android gekoppelte Geräte (JSON) für die Auswahl des PCs, Berechtigung „Geräte in der Nähe“ (Android 12+). */
         @JavascriptInterface fun btGeraete(): String = BtTunnel.geraete()

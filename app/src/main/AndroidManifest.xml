@@ -41,6 +41,8 @@
                 <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
             </intent-filter>
         </receiver>
+        <!-- Abgleich im Hintergrund, solange die App geöffnet ist (Hintergrund.kt): nur Android selbst darf ihn starten -->
+        <service android:name=".HintergrundDienst" android:permission="android.permission.BIND_JOB_SERVICE" android:exported="false" />
         <receiver android:name=".UpdateEmpfaenger" android:exported="false" />
     </application>
     <queries>

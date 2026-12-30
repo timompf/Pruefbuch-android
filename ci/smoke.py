@@ -32,4 +32,10 @@ if geraetupdate:      # Updates der App (Hauptprogramm ab 1.31)
     r = urllib.request.Request(B + "/api/geraet/update", headers={"X-SB-Lokal": LK, "Authorization": "Bearer " + t})
     u = json.loads(urllib.request.urlopen(r, timeout=20).read()); ok(u["art"] == "apk" and u["lage"] == "aktuell", "Updates der App eingeschaltet")
     ok(android_main.apk_bereit(geraetupdate.EIN["ordner"], "1.0.0", True) == "", "ohne geladene Version nichts zu installieren")
+import kopplung
+neu = hasattr(kopplung, "hintergrund_lauf")      # Abgleich im Hintergrund (Hauptprogramm ab 30.12.2026); ein älteres tut nichts
+ok(android_main.hintergrund() == "aus", "Hintergrund: ohne Server kein Abgleich"); android_main.hintergrund_stopp()
+st = json.loads(hol("/geraet/status")[1]); ok(not neu or st["hintergrund"]["moeglich"], "Hintergrund: in der App möglich")
+ok(st["offen_daten"], "angemeldet: Daten geöffnet"); android_main.app_stand(False)
+ok(not neu or not json.loads(hol("/geraet/status")[1])["offen_daten"], "App geschlossen: Daten verschlossen"); android_main.app_stand(True)
 sys.exit(1 if fehler else 0)

@@ -15,6 +15,7 @@ ok(re.search(r'exit 1', w[w.find("name: Signaturschlüssel"):w.find("name: APK b
 
 m = open(os.path.join(B, "app", "src", "main", "AndroidManifest.xml"), encoding="utf-8").read()
 ok(re.search(r'android:name="\.UpdateEmpfaenger" android:exported="false"', m) is not None, "Installation neuer Versionen ist von anderen Apps nicht erreichbar")
+ok(re.search(r'android:name="\.HintergrundDienst" android:permission="android\.permission\.BIND_JOB_SERVICE" android:exported="false"', m) is not None, "Abgleich im Hintergrund startet nur Android selbst")
 
 # Vertrauliches: verbotene Dateiarten und Inhalte in allen eingecheckten Dateien
 VERBOTEN = re.compile(r'(^|/)(keystore/|Fachwissen/|signatur\.properties$|\.env(\..*)?$|GitHub-Secrets[^/]*$)|\.(jks|keystore|p12|pfx|pem|key|p8)$', re.I)

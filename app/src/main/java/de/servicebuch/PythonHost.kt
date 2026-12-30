@@ -28,6 +28,11 @@ object PythonHost {
     fun apkBereit(ctx: Context, version: String, still: Boolean): String { init(ctx); return Python.getInstance().getModule("android_main").callAttr("apk_bereit", ordner(ctx), version, still).toString() }
     fun apkAbgebrochen(ctx: Context, text: String) { init(ctx); Python.getInstance().getModule("android_main").callAttr("apk_abgebrochen", ordner(ctx), text) }
 
+    /** Abgleich im Hintergrund (Hintergrund.kt): nur mit laufendem Dienst, gestartet wird er dafür nicht */
+    fun hintergrund(): String = if (port == 0) "aus" else Python.getInstance().getModule("android_main").callAttr("hintergrund").toString()
+    fun hintergrundStopp() { if (port != 0) Python.getInstance().getModule("android_main").callAttr("hintergrund_stopp") }
+    fun appStand(offen: Boolean) { if (port != 0) Python.getInstance().getModule("android_main").callAttr("app_stand", offen) }
+
     /** Zugangswert für die Oberfläche (seit 1.5.2): nur wer ihn kennt, erreicht /api/ und /geraet/ des Dienstes – andere Apps auf dem Handy nicht. */
     fun token(ctx: Context): String = synchronized(lock) {
         init(ctx)
